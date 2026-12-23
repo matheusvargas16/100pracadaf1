@@ -1,0 +1,787 @@
+ commencer le draft ?"],
+"Pronto pra próxima corrida?":["Ready for the next race?","¿Listo para la siguiente carrera?","Pronto per la prossima gara?","Prêt pour la prochaine course ?"],
+"ficou sem item neste draft.":["ended up without an item in this draft.","quedó sin objeto en este draft.","è rimasto senza oggetto in questo draft.","s'est retrouvé sans objet dans ce draft."],
+"Aguardando a primeira volta…":["Waiting for the first lap…","Esperando la primera vuelta…","In attesa del primo giro…","En attente du premier tour…"],
+"Fica na pista no safety car,":["Stays out under safety car,","Se queda en pista con safety car,","Resta in pista con safety car,","Reste en piste sous safety car,"],
+"de overall a temporada toda)":["overall all season)","de overall toda la temporada)","di overall tutta la stagione)","d'overall toute la saison)"],
+"· reservado nos seus lances:":["· reserved in your bids:","· reservado en tus pujas:","· riservato nelle tue offerte:","· réservé dans vos enchères :"],
+"pontos. Sua equipe terminou em":["points. Your team finished in","puntos. Tu equipo terminó en","punti. La tua squadra ha finito in","points. Votre écurie a fini en"],
+"🌧 Largada com pista molhada em":["🌧 Wet-track start at","🌧 Salida con pista mojada en","🌧 Partenza con pista bagnata a","🌧 Départ sur piste mouillée à"],
+"(mediano aleatório, sem custo).":["(random mid-tier, no cost).","(mediano aleatorio, sin costo).","(medio casuale, senza costo).","(médian aléatoire, sans coût)."],
+"🏖 Metade da temporada · corrida":["🏖 Halfway through the season · race","🏖 Mitad de la temporada · carrera","🏖 Metà stagione · gara","🏖 Mi-saison · course"],
+". O líder fica com o que sobrar.":[". The leader gets what's left.",". El líder se queda con lo que sobre.",". Il leader prende ciò che resta.",". Le leader récupère ce qui reste."],
+"Nenhuma outra equipe nesta sala.":["No other team in this room.","Ningún otro equipo en esta sala.","Nessun'altra squadra in questa stanza.","Aucune autre écurie dans ce salon."],
+"Toca em qualquer lugar pra pular":["Tap anywhere to skip","Toca en cualquier lugar para saltar","Tocca ovunque per saltare","Touchez n'importe où pour passer"],
+"Você montou a equipe campeã, com":["You built the champion team, with","Armaste el equipo campeón, con","Hai costruito la squadra campionessa, con","Vous avez monté l'écurie championne, avec"],
+"não escolheu a tempo e ficou com":["didn't pick in time and got","no eligió a tiempo y se quedó con","non ha scelto in tempo e ha preso","n'a pas choisi à temps et a récupéré"],
+"Mantém o pneu atual na relargada,":["Keeps the current tyre at the restart,","Mantiene el neumático actual en la relanzada,","Mantiene la gomma attuale alla ripartenza,","Garde le pneu actuel au redépart,"],
+"Quantos pontos cada equipe ganhou":["How many points each team earned","Cuántos puntos ganó cada equipo","Quanti punti ha guadagnato ogni squadra","Combien de points chaque écurie a gagnés"],
+"pts) é campeã se somar pelo menos":["pts) is champion if it scores at least","pts) es campeona si suma al menos","pts) è campionessa se segna almeno","pts) est championne si elle marque au moins"],
+"· a pista seca por volta da volta":["· the track dries around lap","· la pista se seca alrededor de la vuelta","· la pista si asciuga intorno al giro","· la piste sèche vers le tour"],
+"— entra no box no fim desta volta":["— comes into the pits at the end of this lap","— entra a boxes al final de esta vuelta","— entra ai box alla fine di questo giro","— entre aux stands à la fin de ce tour"],
+"Chuva prevista a partir da volta ~":["Rain forecast from lap ~","Lluvia prevista desde la vuelta ~","Pioggia prevista dal giro ~","Pluie prévue à partir du tour ~"],
+"Pronto aqui! Só esperando a galera":["Ready here! Just waiting for the gang","¡Listo aquí! Solo esperando a la banda","Pronto qui! Aspetto solo la compagnia","Prêt ici ! J'attends juste la bande"],
+"🎠 Draft de itens depois da corrida":["🎠 Item draft after the race","🎠 Draft de objetos después de la carrera","🎠 Draft di oggetti dopo la gara","🎠 Draft d'objets après la course"],
+"C A M P E Ã O D A T E M P O R A D A":["S E A S O N   C H A M P I O N","C A M P E Ó N   D E   L A   T E M P O R A D A","C A M P I O N E   D E L L A   S T A G I O N E","C H A M P I O N   D E   L A   S A I S O N"],
+"Chuva no próximo GP muda tudo, hein":["Rain at the next GP changes everything, huh","Lluvia en el próximo GP cambia todo, ¿eh?","Pioggia al prossimo GP cambia tutto, eh","La pluie au prochain GP change tout, hein"],
+"Essa última corrida foi maluquice 😅":["That last race was madness 😅","Esa última carrera fue una locura 😅","Quell'ultima gara è stata una follia 😅","Cette dernière course était de la folie 😅"],
+"· Reserva":["· Reserve","· Reserva","· Riserva","· Réserve"],
+"Você +":["You +","Tú +","Tu +","Vous +"],
+"· você +":["· you +","· tú +","· tu +","· vous +"],
+"Oculto, ninguém vê os pontos de carro que os rivais compraram.":["Hidden, nobody sees the car points rivals bought.","Oculto, nadie ve los puntos de coche que compraron los rivales.","Nascosto, nessuno vede i punti macchina comprati dai rivali.","Masqué, personne ne voit les points de voiture achetés par les rivaux."],
+"Visível, o saldo de todas as equipes aparece durante o leilão.":["Visible, every team's balance shows during the auction.","Visible, el saldo de todos los equipos aparece durante la subasta.","Visibile, il saldo di tutte le squadre appare durante l'asta.","Visible, le solde de toutes les écuries s'affiche pendant les enchères."],
+"Oculto, ninguém sabe quanto sobrou pros rivais durante o leilão.":["Hidden, nobody knows how much rivals have left during the auction.","Oculto, nadie sabe cuánto les sobró a los rivales durante la subasta.","Nascosto, nessuno sa quanto resta ai rivali durante l'asta.","Masqué, personne ne sait ce qu'il reste aux rivaux pendant les enchères."],
+"Visível, o overall de cada piloto aparece no leilão e no mercado.":["Visible, each driver's overall shows in the auction and market.","Visible, el overall de cada piloto aparece en subasta y mercado.","Visibile, l'overall di ogni pilota appare in asta e mercato.","Visible, l'overall de chaque pilote s'affiche aux enchères et au marché."],
+"Visível, todo mundo vê os pontos de carro que cada equipe comprou.":["Visible, everyone sees the car points each team bought.","Visible, todos ven los puntos de coche que compró cada equipo.","Visibile, tutti vedono i punti macchina comprati da ogni squadra.","Visible, tout le monde voit les points de voiture achetés par chaque écurie."],
+"Visível, todo mundo sabe quais itens especiais cada equipe comprou na vitrine.":["Visible, everyone knows which special items each team bought in the showcase.","Visible, todos saben qué objetos especiales compró cada equipo en la vitrina.","Visibile, tutti sanno quali oggetti speciali ha comprato ogni squadra in vetrina.","Visible, tout le monde sait quels objets spéciaux chaque écurie a achetés en vitrine."],
+"Oculto, você escolhe pelo nome, sem ver o número de cada piloto — e a média dos rivais também some.":["Hidden, you pick by name, without seeing each driver's number — and rivals' average disappears too.","Oculto, eliges por nombre, sin ver el número de cada piloto — y el promedio de los rivales también desaparece.","Nascosto, scegli per nome, senza vedere il numero di ogni pilota — e anche la media dei rivali sparisce.","Masqué, vous choisissez au nom, sans voir le chiffre de chaque pilote — et la moyenne des rivaux disparaît aussi."],
+"Leilão, mercado e upgrades iguais — depois uma corrida única longa, 3 pilotos revezando num carro só, dia e noite.":["Same auction, market and upgrades — then one long race, 3 drivers sharing one car, day and night.","Subasta, mercado y mejoras iguales — después una carrera única larga, 3 pilotos turnándose en un solo coche, día y noche.","Asta, mercato e potenziamenti uguali — poi una gara unica lunga, 3 piloti a turno su una sola macchina, giorno e notte.","Mêmes enchères, marché et améliorations — puis une course unique longue, 3 pilotes se relayant sur une seule voiture, jour et nuit."],
+"Oculto, ninguém sabe quais itens especiais os rivais compraram — os itens passivos que cada um comprou na vitrine.":["Hidden, nobody knows which special items rivals bought — the passive items each bought in the showcase.","Oculto, nadie sabe qué objetos especiales compraron los rivales — los pasivos que cada uno compró en la vitrina.","Nascosto, nessuno sa quali oggetti speciali hanno comprato i rivali — i passivi comprati in vetrina.","Masqué, personne ne sait quels objets spéciaux les rivaux ont achetés — les passifs achetés en vitrine."],
+"Sala · Draft F1":["Room · Draft F1","Sala · Draft F1","Stanza · Draft F1","Salon · Draft F1"],
+"Leilão · Draft F1":["Auction · Draft F1","Subasta · Draft F1","Asta · Draft F1","Enchères · Draft F1"],
+"Pistas · Draft F1":["Tracks · Draft F1","Pistas · Draft F1","Circuiti · Draft F1","Circuits · Draft F1"],
+"Mercado · Draft F1":["Market · Draft F1","Mercado · Draft F1","Mercato · Draft F1","Marché · Draft F1"],
+"Upgrades · Draft F1":["Upgrades · Draft F1","Mejoras · Draft F1","Potenziamenti · Draft F1","Améliorations · Draft F1"],
+"Temporada · Draft F1":["Season · Draft F1","Temporada · Draft F1","Stagione · Draft F1","Saison · Draft F1"],
+"Como jogar · Draft F1":["How to play · Draft F1","Cómo jugar · Draft F1","Come giocare · Draft F1","Comment jouer · Draft F1"],
+"Privacidade · Draft F1":["Privacy · Draft F1","Privacidad · Draft F1","Privacy · Draft F1","Confidentialité · Draft F1"],
+"Rankings · Draft F1":["Rankings · Draft F1","Rankings · Draft F1","Classifiche · Draft F1","Classements · Draft F1"],
+"Salas online · Draft F1":["Online rooms · Draft F1","Salas online · Draft F1","Stanze online · Draft F1","Salons en ligne · Draft F1"],
+"Itens · Draft F1":["Items · Draft F1","Objetos · Draft F1","Oggetti · Draft F1","Objets · Draft F1"],
+"Contra bots · Draft F1":["Vs bots · Draft F1","Contra bots · Draft F1","Contro i bot · Draft F1","Contre les bots · Draft F1"],
+"Configuração · Draft F1":["Setup · Draft F1","Configuración · Draft F1","Configurazione · Draft F1","Configuration · Draft F1"],
+"Le Mans · Draft F1":["Le Mans · Draft F1","Le Mans · Draft F1","Le Mans · Draft F1","Le Mans · Draft F1"],
+"Draft F1 — leilão de pilotos com R$ 100":["Draft F1 — driver auction with R$ 100","Draft F1 — subasta de pilotos con R$ 100","Draft F1 — asta di piloti con R$ 100","Draft F1 — enchères de pilotes avec R$ 100"],
+/* lemans */
+"24 Horas de Le Mans":["24 Hours of Le Mans","24 Horas de Le Mans","24 Ore di Le Mans","24 Heures du Mans"],
+"Revezamento":["Driver rotation","Relevo","Turno piloti","Relais"],
+"Troca de piloto":["Driver change","Cambio de piloto","Cambio pilota","Changement de pilote"],
+"Trocar piloto":["Change driver","Cambiar piloto","Cambia pilota","Changer de pilote"],
+"quem está no carro":["who is in the car","quién está en el coche","chi è in macchina","qui est dans la voiture"],
+"No carro:":["In the car:","En el coche:","In macchina:","Dans la voiture :"],
+"Descansando":["Resting","Descansando","A riposo","Au repos"],
+"Madrugada":["Early hours","Madrugada","Notte fonda","Petit matin"],
+"Amanhecer":["Dawn","Amanecer","Alba","Aube"],
+"Entardecer":["Dusk","Atardecer","Tramonto","Crépuscule"],
+"Reta Mulsanne":["Mulsanne Straight","Recta Mulsanne","Rettilineo Mulsanne","Ligne droite des Hunaudières"],
+"Circuito de la Sarthe":["Circuit de la Sarthe","Circuito de la Sarthe","Circuito della Sarthe","Circuit de la Sarthe"],
+"hora":["hour","hora","ora","heure"],
+"horas":["hours","horas","ore","heures"],
+"de corrida":["of racing","de carrera","di gara","de course"],
+"relógio":["clock","reloj","orologio","horloge"],
+"noite":["night","noche","notte","nuit"],
+"dia":["day","día","giorno","jour"],
+/* pódio share */
+"pontos ·":["points ·","puntos ·","punti ·","points ·"],
+"vitórias":["wins","victorias","vittorie","victoires"],
+"vitória":["win","victoria","vittoria","victoire"],
+"🏆 Campeão da temporada":["🏆 Season champion","🏆 Campeón de la temporada","🏆 Campione della stagione","🏆 Champion de la saison"],
+"Baixar imagem":["Download image","Descargar imagen","Scarica immagine","Télécharger l'image"],
+"Copiar legenda":["Copy caption","Copiar leyenda","Copia didascalia","Copier la légende"],
+"Legenda copiada!":["Caption copied!","¡Leyenda copiada!","Didascalia copiata!","Légende copiée !"],
+"Compartilhar":["Share","Compartir","Condividi","Partager"],
+"Resultado final":["Final result","Resultado final","Risultato finale","Résultat final"],
+"Classificação final":["Final standings","Clasificación final","Classifica finale","Classement final"],
+"Nova temporada":["New season","Nueva temporada","Nuova stagione","Nouvelle saison"],
+"Jogar de novo":["Play again","Jugar de nuevo","Gioca di nuovo","Rejouer"],
+"Voltar ao início":["Back to home","Volver al inicio","Torna alla home","Retour à l'accueil"],
+"Season Break":["Season Break","Season Break","Season Break","Season Break"],
+"🏖 Season Break":["🏖 Season Break","🏖 Season Break","🏖 Season Break","🏖 Season Break"],
+"Distribuir pontos":["Distribute points","Distribuir puntos","Distribuisci punti","Distribuer les points"],
+"Pontos do Season Break":["Season Break points","Puntos del Season Break","Punti del Season Break","Points du Season Break"],
+"Draft de itens":["Item draft","Draft de objetos","Draft di oggetti","Draft d'objets"],
+"🎠 Draft de itens":["🎠 Item draft","🎠 Draft de objetos","🎠 Draft di oggetti","🎠 Draft d'objets"],
+"Ordem do draft":["Draft order","Orden del draft","Ordine del draft","Ordre du draft"],
+"do pior pro líder":["worst to leader","del peor al líder","dal peggiore al leader","du pire au leader"],
+"Escolha livre":["Free pick","Elección libre","Scelta libera","Choix libre"],
+"Slot cheio":["Slot full","Espacio lleno","Slot pieno","Emplacement plein"],
+"Substituir item":["Replace item","Sustituir objeto","Sostituisci oggetto","Remplacer l'objet"],
+"Slot extra":["Extra slot","Espacio extra","Slot extra","Emplacement supplémentaire"],
+"último lugar":["last place","último lugar","ultimo posto","dernière place"],
+"em último":["in last","en último","ultimo","en dernier"],
+"cerimônia":["ceremony","ceremonia","cerimonia","cérémonie"],
+"Cerimônia do draft":["Draft ceremony","Ceremonia del draft","Cerimonia del draft","Cérémonie du draft"],
+/* frases longas restantes */
+"🏁 Corrida limpa: os 12 carros cruzaram a linha de chegada.":["🏁 Clean race: all 12 cars crossed the finish line.","🏁 Carrera limpia: los 12 coches cruzaron la meta.","🏁 Gara pulita: tutte le 12 macchine hanno tagliato il traguardo.","🏁 Course propre : les 12 voitures ont franchi la ligne d'arrivée."],
+"Rodou! Carro inteiro, sem dano — respira e volta pra briga.":["Spun! Car intact, no damage — breathe and get back in the fight.","¡Trompeó! Coche entero, sin daño — respira y vuelve a la pelea.","Testacoda! Macchina intera, nessun danno — respira e torna in battaglia.","Tête-à-queue ! Voiture intacte, aucun dégât — respirez et revenez dans la bataille."],
+"— sem resposta a tempo, a equipe chamou pelo padrão sensato.":["— no answer in time, the team called the sensible default.","— sin respuesta a tiempo, el equipo llamó la opción sensata.","— nessuna risposta in tempo, la squadra ha chiamato la scelta sensata.","— pas de réponse à temps, l'équipe a appelé le choix sensé."],
+"! Os carros largam de novo da posição, na ordem da interrupção.":["! Cars restart from position, in interruption order.","¡ Los coches relargan desde la posición, en orden de interrupción.","! Le macchine ripartono dalla posizione, in ordine di interruzione.","! Les voitures repartent de leur position, dans l'ordre d'interruption."],
+": o carro quase apagou e ele perdeu posições na primeira volta.":[": the car nearly stalled and he lost positions on lap one.",": el coche casi se apaga y perdió posiciones en la primera vuelta.",": la macchina quasi si è spenta e ha perso posizioni al primo giro.",": la voiture a failli caler et il a perdu des positions au premier tour."],
+"rodou sozinho no meio da corrida e perdeu um tempão até voltar.":["spun on his own mid-race and lost ages getting back.","trompeó solo en medio de la carrera y perdió mucho tiempo en volver.","testacoda da solo a metà gara, ha perso tantissimo tempo per tornare.","tête-à-queue tout seul en pleine course, a perdu un temps fou à revenir."],
+"% de desgaste! O carro está se arrastando — chama pro box agora.":["% wear! The car is dragging — call him in now.","% de desgaste! El coche se arrastra — llámalo a boxes ahora.","% di usura! La macchina si trascina — chiamalo ai box ora.","% d'usure ! La voiture se traîne — appelez-le au stand maintenant."],
+"a partir de agora. Ataca — mas cuida do pneu, o desgaste sobe junto.":["from now on. Attack — but mind the tyre, wear rises too.","desde ahora. Ataca — pero cuida el neumático, el desgaste sube también.","da ora. Attacca — ma occhio alla gomma, l'usura sale insieme.","à partir de maintenant. Attaquez — mais attention au pneu, l'usure monte aussi."],
+"Drive-through agora: passa pelo pit lane sem parar e volta pra briga.":["Drive-through now: through the pit lane without stopping, back to the fight.","Drive-through ahora: pasa por el pit lane sin parar y vuelve a la pelea.","Drive-through ora: passa in pit lane senza fermarti e torna in battaglia.","Drive-through maintenant : passez par la pit lane sans vous arrêter et revenez dans la bataille."],
+"Ele está no box agora — o novo ritmo vale assim que voltar pra pista.":["He's in the pits now — the new pace applies as soon as he's back on track.","Está en boxes ahora — el nuevo ritmo vale al volver a pista.","È ai box ora — il nuovo ritmo vale appena torna in pista.","Il est aux stands — le nouveau rythme s'applique dès le retour en piste."],
+"Relargada de grid parado — como uma largada nova, segura a embreagem.":["Standing restart — like a new start, hold the clutch.","Relanzada con parrilla parada — como una salida nueva, sujeta el embrague.","Ripartenza da fermo — come una nuova partenza, tieni la frizione.","Redépart arrêté — comme un nouveau départ, tenez l'embrayage."],
+"Chuva em 3 voltas — já pensa na troca de pneu, intermediário ou chuva.":["Rain in 3 laps — start thinking tyre change, intermediate or wet.","Lluvia en 3 vueltas — piensa ya en el cambio, intermedio o lluvia.","Pioggia tra 3 giri — pensa già al cambio, intermedia o pioggia.","Pluie dans 3 tours — pensez déjà au changement, intermédiaire ou pluie."],
+"entrou automaticamente, como você planejou. Não precisa mexer em nada.":["came in automatically, as you planned. No need to touch anything.","entró automáticamente, como planeaste. No hace falta tocar nada.","è entrato automaticamente, come pianificato. Non serve toccare nulla.","est entré automatiquement, comme prévu. Rien à toucher."],
+"Chuva na próxima volta! Deixa o intermediário pronto pra trocar o pneu.":["Rain next lap! Have the intermediate ready for the tyre change.","¡Lluvia en la siguiente vuelta! Deja el intermedio listo para cambiar.","Pioggia al prossimo giro! Tieni pronta l'intermedia per il cambio.","Pluie au prochain tour ! Préparez l'intermédiaire pour le changement."],
+"! O pneu passou de 80% de desgaste, furou e ele se arrasta até os boxes.":["! The tyre passed 80% wear, punctured, and he drags to the pits.","¡ El neumático pasó del 80% de desgaste, pinchó y se arrastra a boxes.","! La gomma ha superato l'80% di usura, forata, si trascina ai box.","! Le pneu a dépassé 80 % d'usure, crevé, il se traîne aux stands."],
+"carro(s) dos rivais pararam pra trocar de composto quando o tempo virou.":["rival car(s) stopped to change compound when the weather turned.","coche(s) rivales pararon a cambiar compuesto cuando cambió el tiempo.","macchina/e rivali si sono fermate a cambiare mescola quando il tempo è cambiato.","voiture(s) rivale(s) se sont arrêtées pour changer de composé quand le temps a tourné."],
+"% — daqui pra frente perde bastante rendimento até a parada da estratégia.":["% — from here it loses a lot of performance until the strategy stop.","% — de aquí en adelante pierde bastante rendimiento hasta la parada de la estrategia.","% — da qui perde molta prestazione fino alla sosta della strategia.","% — à partir d'ici elle perd beaucoup de performance jusqu'à l'arrêt de stratégie."],
+"é chamado pro box — completa a volta e entra na entrada dos boxes, com pneu":["is called in — completes the lap and enters the pit entry, on tyres","es llamado a boxes — completa la vuelta y entra en la entrada de boxes, con neumático","è chiamato ai box — completa il giro ed entra in corsia box, con gomma","est appelé au stand — termine le tour et entre dans la voie des stands, en pneus"],
+"A corrida está parada na bandeira vermelha — o novo ritmo vale na relargada.":["The race is stopped under red flag — the new pace applies at the restart.","La carrera está parada con bandera roja — el nuevo ritmo vale en la relanzada.","La gara è ferma con bandiera rossa — il nuovo ritmo vale alla ripartenza.","La course est arrêtée sous drapeau rouge — le nouveau rythme s'applique au redépart."],
+"aproveitou o safety car pra parar — undercut em cima de quem ficou na pista.":["used the safety car to stop — undercut on those who stayed out.","aprovechó el safety car para parar — undercut sobre quien se quedó en pista.","ha sfruttato la safety car per fermarsi — undercut su chi è rimasto in pista.","a profité de la safety car pour s'arrêter — undercut sur ceux restés en piste."],
+"! Cada equipe decidiu na hora: parar e trocar de composto, ou ficar na pista.":["! Each team decided on the spot: stop and change compound, or stay out.","¡ Cada equipo decidió al momento: parar y cambiar compuesto, o quedarse en pista.","! Ogni squadra ha deciso sul momento: fermarsi e cambiare mescola, o restare in pista.","! Chaque écurie a décidé sur le vif : s'arrêter et changer de composé, ou rester en piste."],
+"Furo! Pneu furado — chama pro box manual agora, não espera a volta planejada.":["Puncture! Flat tyre — call him in manually now, don't wait for the planned lap.","¡Pinchazo! Neumático pinchado — llámalo a boxes manual ahora, no esperes la vuelta planeada.","Foratura! Gomma forata — chiamalo ai box manuale ora, non aspettare il giro pianificato.","Crevaison ! Pneu crevé — appelez-le au stand manuel maintenant, n'attendez pas le tour prévu."],
+"Referência dos 70% atingida: box automático, como estava na estratégia — pneu":["70% reference reached: automatic pit, as in the strategy — tyre","Referencia del 70% alcanzada: box automático, como en la estrategia — neumático","Riferimento 70% raggiunto: box automatico, come da strategia — gomma","Référence des 70 % atteinte : arrêt automatique, comme dans la stratégie — pneu"],
+": ele entra no box sozinho no fim dela — ou antecipa no botão manual, se quiser.":[": he comes in on his own at the end of it — or bring it forward with the manual button.",": entra a boxes solo al final — o adelántalo con el botón manual."," : entra ai box da solo alla fine — o anticipalo col pulsante manuale.",": il entre tout seul à la fin — ou avancez-le avec le bouton manuel."],
+"🔧 Erro de pit stop custou segundos preciosos a uma das equipes do meio do pelotão.":["🔧 A pit stop error cost precious seconds to a midfield team.","🔧 Un error de pit stop costó segundos preciosos a un equipo del medio del pelotón.","🔧 Un errore ai box è costato secondi preziosi a una squadra di metà gruppo.","🔧 Une erreur d'arrêt a coûté des secondes précieuses à une écurie du milieu de peloton."],
+"%: rendimento caindo forte. Segura até a volta planejada ou antecipa no botão manual.":["%: performance dropping hard. Hold to the planned lap or bring it forward manually.","%: rendimiento cayendo fuerte. Aguanta hasta la vuelta planeada o adelanta con el botón manual.","%: prestazione in forte calo. Tieni fino al giro pianificato o anticipa col pulsante manuale.","% : performance en forte chute. Tenez jusqu'au tour prévu ou avancez manuellement."],
+"e a pista secou! Cada equipe decidiu na hora: parar e trocar de composto, ou ficar na pista.":["and the track dried! Each team decided on the spot: stop and change compound, or stay out.","¡y la pista se secó! Cada equipo decidió al momento: parar y cambiar compuesto, o quedarse.","e la pista si è asciugata! Ogni squadra ha deciso sul momento: fermarsi e cambiare mescola, o restare.","et la piste a séché ! Chaque écurie a décidé sur le vif : s'arrêter et changer de composé, ou rester."],
+"%, rendimento desabando. A parada da estratégia vem aí — ou chama pro box manual pra antecipar.":["%, performance collapsing. The strategy stop is coming — or call him in manually to bring it forward.","%, rendimiento desplomándose. La parada de la estrategia viene ahí — o llámalo manual para adelantar.","%, prestazione in crollo. La sosta della strategia arriva — o chiamalo manuale per anticiparla.","%, performance qui s'effondre. L'arrêt de stratégie arrive — ou appelez-le manuellement pour l'avancer."],
+": o pelotão se juntou todo atrás dele, as diferenças zeraram e a relargada embaralhou a corrida.":[": the field bunched up behind him, gaps erased, and the restart shuffled the race.",": el pelotón se juntó tras él, las diferencias a cero y la relanzada mezcló la carrera.",": il gruppo si è ricompattato dietro di lui, distacchi azzerati e ripartenza che ha rimescolato la gara.",": le peloton s'est regroupé derrière lui, écarts effacés et redépart qui a mélangé la course."],
+"! O pelotão inteiro se junta atrás dele — as diferenças zeram e a relargada vira uma corrida nova.":["! The whole field bunches behind him — gaps erased and the restart becomes a new race.","¡ Todo el pelotón se junta tras él — diferencias a cero y la relanzada es una carrera nueva.","! Tutto il gruppo si ricompatta dietro di lui — distacchi azzerati e ripartenza come una gara nuova.","! Tout le peloton se regroupe derrière lui — écarts effacés, le redépart devient une nouvelle course."],
+"Parou de chover! Decide no painel: box pra qual composto, ou fica e aproveita o intermediário. Sem pausa, hein.":["Rain stopped! Decide in the panel: pit for which compound, or stay and use the intermediate. No pause, mind.","¡Dejó de llover! Decide en el panel: box por qué compuesto, o quédate y aprovecha el intermedio. Sin pausa, ¿eh?","Ha smesso di piovere! Decidi nel pannello: box per quale mescola, o resta e sfrutta l'intermedia. Senza pausa, eh.","La pluie s'est arrêtée ! Décidez dans le panneau : stand pour quel composé, ou restez et profitez de l'intermédiaire. Sans pause, hein."],
+"🔩 Desgaste acumulado da temporada: motor e chassi de todas as equipes gastaram mais um pouco. Sua equipe: motor":["🔩 Accumulated season wear: every team's engine and chassis wore a bit more. Your team: engine","🔩 Desgaste acumulado de la temporada: motor y chasis de todos gastaron un poco más. Tu equipo: motor","🔩 Usura accumulata della stagione: motore e telaio di tutti si sono consumati ancora. La tua squadra: motore","🔩 Usure accumulée de la saison : moteur et châssis de toutes les écuries ont encore un peu souffert. Votre écurie : moteur"],
+"Chuva chegou! Decide no painel: box pra qual composto, ou fica na pista. O relógio tá correndo junto com a corrida.":["Rain's here! Decide in the panel: pit for which compound, or stay out. The clock runs with the race.","¡Llegó la lluvia! Decide en el panel: box por qué compuesto, o quédate en pista. El reloj corre con la carrera.","Pioggia arrivata! Decidi nel pannello: box per quale mescola, o resta in pista. L'orologio corre con la gara.","La pluie est là ! Décidez dans le panneau : stand pour quel composé, ou restez en piste. L'horloge court avec la course."],
+"! Corrida interrompida e relargada do grid, na ordem da interrupção — cada um com um jogo de pneu que ainda restava.":["! Race stopped and restarted from the grid, in interruption order — each on a remaining tyre set.","¡ Carrera interrumpida y relanzada desde la parrilla, en orden de interrupción — cada uno con un juego restante.","! Gara interrotta e ripartita dalla griglia, in ordine di interruzione — ognuno con un treno rimasto.","! Course interrompue et repartie de la grille, dans l'ordre d'interruption — chacun sur un train restant."],
+"! Passou de 80% de desgaste e furou — o carro se arrasta. Chama pro box manual agora, sem esperar a volta planejada.":["! Passed 80% wear and punctured — the car drags. Call him in manually now, don't wait for the planned lap.","¡ Pasó del 80% de desgaste y pinchó — el coche se arrastra. Llámalo manual ahora, sin esperar la vuelta planeada.","! Oltre l'80% di usura e forata — la macchina si trascina. Chiamalo manuale ora, senza aspettare il giro pianificato.","! Au-delà de 80 % d'usure et crevé — la voiture se traîne. Appelez-le manuellement, sans attendre le tour prévu."],
+"Safety car, safety car — decide rápido: parar agora perde bem menos tempo. Cola na fila e fica pronto pra relargada.":["Safety car, safety car — decide fast: stopping now loses far less time. Join the queue and be ready for the restart.","Safety car, safety car — decide rápido: parar ahora pierde mucho menos tiempo. Pégate a la fila y prepárate para la relanzada.","Safety car, safety car — decidi in fretta: fermarsi ora perde molto meno tempo. Mettiti in fila e preparati alla ripartenza.","Safety car, safety car — décidez vite : s'arrêter maintenant perd bien moins de temps. Rejoignez la file et soyez prêt au redépart."],
+"— os carros param e a relargada vai ser com grid parado. Cada equipe escolhe o pneu da relargada entre os jogos que ainda restam.":["— cars stop and the restart will be standing. Each team picks restart tyres from remaining sets.","— los coches paran y la relanzada será con parrilla parada. Cada equipo elige el neumático entre los juegos restantes.","— le macchine si fermano e la ripartenza sarà da fermo. Ogni squadra sceglie la gomma tra i treni rimasti.","— les voitures s'arrêtent, redépart arrêté. Chaque écurie choisit ses pneus parmi les trains restants."],
+"! Quem está de pneu de seco vai sofrer — cada equipe decide agora: parar e trocar pra qual composto, ou ficar. A corrida não pausa.":["! Those on dry tyres will suffer — each team decides now: stop for which compound, or stay. The race doesn't pause.","¡ Quien va de seco sufrirá — cada equipo decide ahora: parar por qué compuesto, o quedarse. La carrera no pausa.","! Chi è su gomme da asciutto soffrirà — ogni squadra decide ora: fermarsi per quale mescola, o restare. La gara non si ferma.","! Ceux en pneus secs vont souffrir — chaque écurie décide maintenant : s'arrêter pour quel composé, ou rester. La course ne s'arrête pas."],
+"🛠 Estratégias cumpridas: todo mundo parou pelo menos uma vez — e quem montou plano de 2 ou 3 paradas fez cada uma na volta combinada.":["🛠 Strategies fulfilled: everyone stopped at least once — and 2/3-stop plans hit each planned lap.","🛠 Estrategias cumplidas: todos pararon al menos una vez — y los planes de 2 o 3 paradas cumplieron cada vuelta.","🛠 Strategie rispettate: tutti si sono fermati almeno una volta — e i piani da 2 o 3 soste hanno centrato ogni giro.","🛠 Stratégies respectées : tout le monde s'est arrêté au moins une fois — et les plans à 2 ou 3 arrêts ont visé chaque tour prévu."],
+"🔩 Desgaste acumulado: motor e chassi de todas as equipes gastaram mais um pouco — isso vale pra temporada toda (ritmo agressivo gasta mais). Sua equipe: motor":["🔩 Accumulated wear: every team's engine and chassis wore more — it counts all season (aggressive pace wears more). Your team: engine","🔩 Desgaste acumulado: motor y chasis de todos gastaron más — vale toda la temporada (ritmo agresivo gasta más). Tu equipo: motor","🔩 Usura accumulata: motore e telaio di tutti si sono consumati di più — vale tutta la stagione (ritmo aggressivo consuma di più). La tua squadra: motore","🔩 Usure accumulée : moteur et châssis de toutes les écuries ont encore souffert — ça compte toute la saison (rythme agressif use plus). Votre écurie : moteur"],
+"! Decidam na hora: parar e trocar de composto, ou ficar — a corrida não pausa.":["! Decide on the spot: stop and change compound, or stay — the race doesn't pause.","¡ Decidan al momento: parar y cambiar compuesto, o quedarse — la carrera no pausa.","! Decidete sul momento: fermarsi e cambiare mescola, o restare — la gara non si ferma.","! Décidez sur le vif : s'arrêter et changer de composé, ou rester — la course ne s'arrête pas."],
+"Clica no link, escolhe teu apelido e cai direto na minha sala — sem criar conta:":["Click the link, pick your nickname and land straight in my room — no account needed:","Haz clic en el enlace, elige tu apodo y caes directo en mi sala — sin crear cuenta:","Clicca il link, scegli il soprannome e arrivi diretto nella mia stanza — senza account:","Cliquez le lien, choisissez votre pseudo et arrivez directement dans mon salon — sans compte :"],
+"Escolhe nome, cor e escudo da tua equipe. Todo mundo pronto, a temporada começa.":["Pick your team's name, colour and shield. Everyone ready, the season starts.","Elige nombre, color y escudo de tu equipo. Todos listos, empieza la temporada.","Scegli nome, colore e scudo della tua squadra. Tutti pronti, la stagione inizia.","Choisissez nom, couleur et bouclier de votre écurie. Tout le monde prêt, la saison commence."],
+"Essa sala não existe mais ou já fechou. Pede um convite novo pra quem te chamou.":["That room no longer exists or already closed. Ask your inviter for a new invite.","Esa sala ya no existe o ya cerró. Pide una invitación nueva a quien te llamó.","Quella stanza non esiste più o è chiusa. Chiedi un nuovo invito a chi ti ha chiamato.","Ce salon n'existe plus ou est déjà fermé. Demandez une nouvelle invitation à votre hôte."],
+"Não achei nenhuma sala com esse código. Confira os números com quem te convidou.":["No room found with that code. Check the numbers with your inviter.","No encontré sala con ese código. Revisa los números con quien te invitó.","Nessuna stanza con quel codice. Controlla i numeri con chi ti ha invitato.","Aucun salon avec ce code. Vérifiez les chiffres avec votre hôte."],
+"%: daqui pra frente o rendimento cai forte. Chama pro box no painel quando quiser.":["%: from here performance drops hard. Call him in from the panel whenever.","%: de aquí en adelante el rendimiento cae fuerte. Llámalo a boxes en el panel cuando quieras.","%: da qui la prestazione cala forte. Chiamalo ai box dal pannello quando vuoi.","% : à partir d'ici la performance chute fort. Appelez-le au stand depuis le panneau quand vous voulez."],
+"Sem limite de tempo: a temporada só começa quando todos derem pronto e o dono iniciar.":["No time limit: the season only starts when everyone readies up and the owner starts.","Sin límite de tiempo: la temporada solo empieza cuando todos marquen listo y el dueño inicie.","Senza limite di tempo: la stagione inizia solo quando tutti sono pronti e il proprietario avvia.","Sans limite de temps : la saison ne commence que quand tout le monde est prêt et le propriétaire lance."],
+"Essa conta do Google já está ligada a outra conta do jogo. Entra com ela na aba Entrar.":["That Google account is already linked to another game account. Sign in with it in the Sign in tab.","Esa cuenta de Google ya está ligada a otra cuenta del juego. Entra con ella en la pestaña Entrar.","Quell'account Google è già collegato a un altro account di gioco. Accedi con esso nella scheda Accedi.","Ce compte Google est déjà lié à un autre compte de jeu. Connectez-vous avec dans l'onglet Connexion."],
+"Servidor online indisponível no momento. Você ainda pode jogar contra bots no modo solo.":["Online server unavailable right now. You can still play vs bots in solo mode.","Servidor online no disponible ahora. Aún puedes jugar contra bots en modo solo.","Server online non disponibile ora. Puoi comunque giocare contro i bot in solo.","Serveur en ligne indisponible pour le moment. Vous pouvez toujours jouer contre les bots en solo."],
+". Confirma lá e depois entra aqui com teu e-mail e senha — teu nome fixo já fica guardado.":[". Confirm there, then sign in here with email and password — your fixed name is saved.",". Confirma ahí y luego entra aquí con tu e-mail y contraseña — tu nombre fijo queda guardado.",". Conferma lì e poi accedi qui con e-mail e password — il nome fisso è salvato.",". Confirmez là-bas, puis connectez-vous ici avec e-mail et mot de passe — votre nom fixe est gardé."],
+"Essa sala já fechou — não tem ninguém nela agora. Pede um convite novo pra quem te chamou.":["That room already closed — nobody's in it now. Ask your inviter for a new invite.","Esa sala ya cerró — no hay nadie ahora. Pide una invitación nueva a quien te llamó.","Quella stanza è chiusa — non c'è nessuno ora. Chiedi un nuovo invito a chi ti ha chiamato.","Ce salon est déjà fermé — personne dedans. Demandez une nouvelle invitation à votre hôte."],
+"Não foi possível carregar o servidor online. O modo solo continua funcionando normalmente.":["Couldn't load the online server. Solo mode keeps working normally.","No se pudo cargar el servidor online. El modo solo sigue funcionando normal.","Impossibile caricare il server online. La modalità solo funziona normalmente.","Impossible de charger le serveur en ligne. Le mode solo fonctionne normalement."],
+"O login com Google ainda não foi ativado no servidor. Entra com e-mail e senha por enquanto.":["Google sign-in isn't enabled on the server yet. Use email and password for now.","El login con Google aún no está activado en el servidor. Entra con e-mail y contraseña por ahora.","L'accesso Google non è ancora attivo sul server. Usa e-mail e password per ora.","La connexion Google n'est pas encore activée sur le serveur. Utilisez e-mail et mot de passe pour l'instant."],
+": esse é teu nome fixo no jogo. Da próxima vez, entra com teu e-mail e senha de qualquer aparelho.":[": that's your fixed name in the game. Next time, sign in with email and password from any device.",": ese es tu nombre fijo en el juego. La próxima vez entra con tu e-mail y contraseña desde cualquier aparato.",": è il tuo nome fisso nel gioco. La prossima volta accedi con e-mail e password da qualsiasi dispositivo.",": c'est votre nom fixe dans le jeu. La prochaine fois, connectez-vous avec e-mail et mot de passe depuis n'importe quel appareil."],
+"Os jogadores estão decidindo, por piloto: parar e trocar de composto, ou ficar. A corrida não pausa.":["Players are deciding, per driver: stop and change compound, or stay. The race doesn't pause.","Los jugadores están decidiendo, por piloto: parar y cambiar compuesto, o quedarse. La carrera no pausa.","I giocatori stanno decidendo, per pilota: fermarsi e cambiare mescola, o restare. La gara non si ferma.","Les joueurs décident, par pilote : s'arrêter et changer de composé, ou rester. La course ne s'arrête pas."],
+"Tu está dentro de uma sala. Sai da sala antes de sair da conta, pra não perder teu lugar na partida.":["You're in a room. Leave the room before signing out, so you don't lose your place in the match.","Estás dentro de una sala. Sal de la sala antes de cerrar sesión, para no perder tu lugar en la partida.","Sei dentro una stanza. Esci dalla stanza prima di uscire dall'account, per non perdere il posto in partita.","Vous êtes dans un salon. Quittez le salon avant de vous déconnecter, pour ne pas perdre votre place."],
+"Teu e-mail ainda não foi confirmado. Abre o e-mail de confirmação que te enviamos e depois entra aqui.":["Your email isn't confirmed yet. Open the confirmation email we sent, then sign in here.","Tu e-mail aún no fue confirmado. Abre el e-mail de confirmación que enviamos y luego entra aquí.","La tua e-mail non è ancora confermata. Apri l'e-mail di conferma inviata e poi accedi qui.","Votre e-mail n'est pas encore confirmé. Ouvrez l'e-mail de confirmation envoyé, puis connectez-vous ici."],
+"Servidor online indisponível no momento — não deu pra criar a sala. Confira sua conexão e tenta de novo.":["Online server unavailable — couldn't create the room. Check your connection and try again.","Servidor online no disponible — no se pudo crear la sala. Revisa tu conexión e intenta de nuevo.","Server online non disponibile — impossibile creare la stanza. Controlla la connessione e riprova.","Serveur en ligne indisponible — impossible de créer le salon. Vérifiez votre connexion et réessayez."],
+"Tu está dentro de uma sala. Sai da sala antes de entrar em outra conta, pra não perder teu lugar na partida.":["You're in a room. Leave the room before signing into another account, so you don't lose your place.","Estás dentro de una sala. Sal de la sala antes de entrar en otra cuenta, para no perder tu lugar.","Sei dentro una stanza. Esci dalla stanza prima di accedere a un altro account, per non perdere il posto.","Vous êtes dans un salon. Quittez le salon avant de vous connecter à un autre compte, pour ne pas perdre votre place."],
+"Se existir uma conta com esse e-mail, o link pra criar a senha nova já está a caminho. Olha também a caixa de spam.":["If an account exists with that email, the new-password link is on its way. Check spam too.","Si existe una cuenta con ese e-mail, el enlace para la contraseña nueva ya va en camino. Revisa también spam.","Se esiste un account con quell'e-mail, il link per la nuova password è in arrivo. Controlla anche lo spam.","Si un compte existe avec cet e-mail, le lien de nouveau mot de passe est en route. Vérifiez aussi les spams."],
+"Você foi convidado pra uma sala! Escolhe teu apelido e clica em Entrar — tu cai direto no lobby de quem te convidou.":["You were invited to a room! Pick your nickname and click Join — you land straight in your inviter's lobby.","¡Fuiste invitado a una sala! Elige tu apodo y haz clic en Entrar — caes directo en el lobby de quien te invitó.","Sei stato invitato in una stanza! Scegli il soprannome e clicca Entra — arrivi diretto nella lobby di chi ti ha invitato.","Vous avez été invité dans un salon ! Choisissez votre pseudo et cliquez Rejoindre — vous arrivez directement dans le lobby de votre hôte."],
+"⚠️ A sala foi criada, mas algumas opções escolhidas (jogadores, visibilidade e saldos) não puderam ser aplicadas nesta partida.":["⚠️ The room was created, but some chosen options (players, visibility and balances) couldn't be applied in this match.","⚠️ La sala fue creada, pero algunas opciones (jugadores, visibilidad y saldos) no pudieron aplicarse en esta partida.","⚠️ La stanza è stata creata, ma alcune opzioni (giocatori, visibilità e saldi) non hanno potuto essere applicate in questa partita.","⚠️ Le salon a été créé, mais certaines options (joueurs, visibilité et soldes) n'ont pas pu être appliquées dans cette partie."],
+"Toque em um item pra escolher. No draft só sobram nomes medianos. Não escolher a tempo: entra um nome mediano aleatório, sem custo.":["Tap an item to pick. Only mid-tier names remain in the draft. No pick in time: a random mid-tier name comes in, free.","Toca un objeto para elegir. En el draft solo quedan nombres medianos. Sin elegir a tiempo: entra un nombre mediano aleatorio, gratis.","Tocca un oggetto per scegliere. Nel draft restano solo nomi medi. Senza scegliere in tempo: entra un nome medio casuale, gratis.","Touchez un objet pour choisir. Il ne reste que des noms médians au draft. Sans choix à temps : un nom médian aléatoire entre, gratuit."],
+"Decide por piloto: parar e trocar pra qual composto, ou ficar e aproveitar. A corrida NÃO pausa — sem resposta, a equipe chama pro box pra médios.":["Decide per driver: stop for which compound, or stay and make the most of it. The race does NOT pause — no answer, the team calls him in for mediums.","Decide por piloto: parar por qué compuesto, o quedarse y aprovechar. La carrera NO pausa — sin respuesta, el equipo lo llama por medios.","Decidi per pilota: fermarsi per quale mescola, o restare e sfruttare. La gara NON si ferma — senza risposta, la squadra lo chiama per le medie.","Décidez par pilote : s'arrêter pour quel composé, ou rester et en profiter. La course ne s'arrête PAS — sans réponse, l'équipe l'appelle pour des médiums."],
+"Decide por piloto: parar e trocar pra qual composto, ou ficar e arriscar. A corrida NÃO pausa — sem resposta, a equipe chama pro box pra intermediários.":["Decide per driver: stop for which compound, or stay and risk it. The race does NOT pause — no answer, the team calls him in for intermediates.","Decide por piloto: parar por qué compuesto, o quedarse y arriesgar. La carrera NO pausa — sin respuesta, el equipo lo llama por intermedios.","Decidi per pilota: fermarsi per quale mescola, o restare e rischiare. La gara NON si ferma — senza risposta, la squadra lo chiama per le intermedie.","Décidez par pilote : s'arrêter pour quel composé, ou rester et risquer. La course ne s'arrête PAS — sans réponse, l'équipe l'appelle pour des intermédiaires."],
+"Decide agora, pra cada piloto: trocar de pneu ou manter (entre os jogos que ainda restam) e o ritmo da relargada. A corrida só relarga quando todo mundo decidir":["Decide now, for each driver: change tyres or keep (from remaining sets) and restart pace. The race only restarts when everyone decides","Decide ahora, para cada piloto: cambiar neumático o mantener (entre los juegos restantes) y el ritmo de relanzada. La carrera solo relanza cuando todos decidan","Decidi ora, per ogni pilota: cambiare gomma o mantenere (tra i treni rimasti) e ritmo di ripartenza. La gara riparte solo quando tutti decidono","Décidez maintenant, pour chaque pilote : changer de pneus ou garder (parmi les trains restants) et rythme de redépart. La course ne repart que quand tout le monde décide"],
+"Montei uma sala no Draft F1 (100pracada F1): cada um tem R$ 100 pra arrematar pilotos de todas as eras no leilão, a sobra vira o carro e a temporada de GPs decide o título.":["I set up a room in Draft F1 (100pracada F1): everyone has R$ 100 to snap up drivers from all eras at auction, leftovers become the car and the GP season decides the title.","Armé una sala en Draft F1 (100pracada F1): cada uno tiene R$ 100 para rematar pilotos de todas las eras en la subasta, lo que sobra es el coche y la temporada de GPs decide el título.","Ho creato una stanza in Draft F1 (100pracada F1): ognuno ha R$ 100 per aggiudicarsi piloti di tutte le ere all'asta, il resto diventa la macchina e la stagione di GP decide il titolo.","J'ai monté un salon dans Draft F1 (100pracada F1) : chacun a R$ 100 pour s'offrir des pilotes de toutes les époques aux enchères, le reste devient la voiture et la saison de GP décide du titre."],
+"Pole não ganha corrida… mas ajuda 😏":["Pole doesn't win races… but it helps 😏","La pole no gana carreras… pero ayuda 😏","La pole non vince le gare… ma aiuta 😏","La pole ne gagne pas les courses… mais ça aide 😏"],
+"Confirmar equipe e largar em Le Mans":["Confirm team and start at Le Mans","Confirmar equipo y largar en Le Mans","Conferma squadra e parti a Le Mans","Confirmer l'écurie et partir au Mans"],
+"Pegar de graça · entra no slot livre":["Take free · goes into the free slot","Tomar gratis · entra en el espacio libre","Prendi gratis · entra nello slot libero","Prendre gratuitement · entre dans l'emplacement libre"],
+"— ritmo caiu e a condição despencou.":["— pace dropped and condition plummeted.","— el ritmo cayó y la condición se desplomó.","— ritmo calato e condizione crollata.","— rythme en baisse et état en chute."],
+"🏆 Decisão do título — última corrida":["🏆 Title decider — last race","🏆 Decisión del título — última carrera","🏆 Decisione del titolo — ultima gara","🏆 Décision du titre — dernière course"],
+"🔧 Parar agora — trocar pneu e piloto":["🔧 Stop now — change tyres and driver","🔧 Parar ahora — cambiar neumático y piloto","🔧 Fermati ora — cambia gomme e pilota","🔧 Arrêt maintenant — changer pneus et pilote"],
+"Cronômetro de troca rodando: você tem":["Swap clock running: you have","Cronómetro de cambio corriendo: tienes","Cronometro di cambio in corso: hai","Chrono de changement en cours : vous avez"],
+"pontos. O título de pilotos ficou com":["points. The drivers' title went to","puntos. El título de pilotos quedó con","punti. Il titolo piloti è andato a","points. Le titre pilotes est allé à"],
+"Pegar · aí você escolhe qual sai (15s)":["Take · then you pick which goes out (15s)","Tomar · luego eliges cuál sale (15s)","Prendi · poi scegli quale esce (15s)","Prendre · puis vous choisissez lequel sort (15 s)"],
+"Preciso rever minha estratégia de pneu…":["I need to rethink my tyre strategy…","Necesito revisar mi estrategia de neumáticos…","Devo rivedere la mia strategia gomme…","Je dois revoir ma stratégie pneus…"],
+"(mediano aleatório, sem custo) pra você.":["(random mid-tier, free) for you.","(mediano aleatorio, gratis) para ti.","(medio casuale, gratis) per te.","(médian aléatoire, gratuit) pour vous."],
+"Posição dos carros no circuito da Sarthe":["Car positions on the Sarthe circuit","Posición de los coches en el circuito de la Sarthe","Posizione delle macchine sul circuito della Sarthe","Position des voitures sur le circuit de la Sarthe"],
+"☀️ Previsão de pista seca a corrida toda.":["☀️ Dry track forecast all race.","☀️ Previsión de pista seca toda la carrera.","☀️ Previsione di pista asciutta tutta la gara.","☀️ Prévision de piste sèche toute la course."],
+"As equipes estão distribuindo os upgrades…":["Teams are distributing upgrades…","Los equipos están distribuyendo las mejoras…","Le squadre stanno distribuendo i potenziamenti…","Les écuries distribuent les améliorations…"],
+"Imagem do pódio da temporada com o campeão":["Season podium image with the champion","Imagen del podio de la temporada con el campeón","Immagine del podio della stagione con il campione","Image du podium de la saison avec le champion"],
+"já pegou um item e está decidindo qual sai.":["already took an item and is deciding which goes out.","ya tomó un objeto y está decidiendo cuál sale.","ha già preso un oggetto e sta decidendo quale esce.","a déjà pris un objet et décide lequel sort."],
+"chuva você decide na hora, durante a corrida":["rain you decide on the spot, during the race","la lluvia la decides al momento, durante la carrera","la pioggia la decidi sul momento, durante la gara","la pluie, vous décidez sur le vif, pendant la course"],
+"escolheu este e está decidindo qual item sai":["picked this and is deciding which item goes out","eligió este y está decidiendo qué objeto sale","ha scelto questo e sta decidendo quale oggetto esce","a choisi celui-ci et décide quel objet sort"],
+"Draft F1 - 100pracada F1 — pódio da temporada":["Draft F1 - 100pracada F1 — season podium","Draft F1 - 100pracada F1 — podio de la temporada","Draft F1 - 100pracada F1 — podio della stagione","Draft F1 - 100pracada F1 — podium de la saison"],
+"Meu estrategista jura que o duro rende no fim":["My strategist swears the hard pays off at the end","Mi estratega jura que el duro rinde al final","Il mio stratega giura che la dura rende alla fine","Mon stratège jure que le dur paie en fin de course"],
+"na partida contra bots — direto pros upgrades.":["in the bot match — straight to upgrades.","en la partida contra bots — directo a las mejoras.","nella partita contro i bot — dritto ai potenziamenti.","dans la partie contre les bots — directement aux améliorations."],
+"já é campeã de construtores — ninguém alcança os":["is already constructors' champion — nobody can catch the","ya es campeona de constructores — nadie alcanza los","è già campionessa costruttori — nessuno raggiunge i","est déjà championne constructeurs — personne ne rattrape les"],
+"minutos reais · um carro, três pilotos revezando":["real minutes · one car, three drivers rotating","minutos reales · un coche, tres pilotos turnándose","minuti reali · una macchina, tre piloti a turno","minutes réelles · une voiture, trois pilotes en relais"],
+"º na temporada do Draft F1 (100pracada F1) com a":["in the Draft F1 (100pracada F1) season with","º en la temporada del Draft F1 (100pracada F1) con","º nella stagione del Draft F1 (100pracada F1) con","dans la saison du Draft F1 (100pracada F1) avec"],
+"O time com a pior pontuação no campeonato começa.":["The team with the worst championship score starts.","El equipo con peor puntuación en el campeonato empieza.","La squadra col peggior punteggio in campionato inizia.","L'écurie avec le pire score au championnat commence."],
+"minutos reais, 24 horas de corrida. Largada às 16h!":["real minutes, 24 hours of racing. Start at 4pm!","minutos reales, 24 horas de carrera. ¡Salida a las 16h!","minuti reali, 24 ore di gara. Partenza alle 16!","minutes réelles, 24 heures de course. Départ à 16 h !"],
+"— prepara a troca de pneu (intermediário ou chuva).":["— get ready for the tyre change (intermediate or wet).","— prepara el cambio de neumático (intermedio o lluvia).","— prepara il cambio gomme (intermedia o pioggia).","— préparez le changement de pneus (intermédiaire ou pluie)."],
+"): entra no box no fim dela — + adia, botão antecipa":["): comes in at the end of it — + delays, button brings forward","): entra a boxes al final — + retrasa, el botón adelanta","): entra ai box alla fine — + rimanda, il pulsante anticipa",") : entre aux stands à la fin — + retarde, le bouton avance"],
+"achou ritmo do nada e vem voando pra cima do pelotão!":["found pace from nowhere and is flying up to the field!","¡encontró ritmo de la nada y viene volando sobre el pelotón!","ha trovato ritmo dal nulla e vola sul gruppo!","a trouvé du rythme de nulle part et fonce sur le peloton !"],
+"! O carro quase apagou e ele perdeu posições na saída.":["! The car nearly stalled and he lost positions at the start.","¡ El coche casi se apaga y perdió posiciones en la salida.","! La macchina quasi si è spenta e ha perso posizioni alla partenza.","! La voiture a failli caler et il a perdu des positions au départ."],
+"Só contra bots: pula direto pro resultado desta corrida":["Bots only: skip straight to this race's result","Solo contra bots: salta directo al resultado de esta carrera","Solo contro i bot: salta diretto al risultato di questa gara","Bots uniquement : passer directement au résultat de cette course"],
+"🌧 Chuva para a corrida toda: largada com pista molhada.":["🌧 Rain all race: wet-track start.","🌧 Lluvia toda la carrera: salida con pista mojada.","🌧 Pioggia tutta la gara: partenza con pista bagnata.","🌧 Pluie toute la course : départ sur piste mouillée."],
+"Quem está de slick vai sofrer — pneu de chuva vira ouro.":["Those on slicks will suffer — wet tyres turn to gold.","Quien va de slick sufrirá — el neumático de lluvia vale oro.","Chi è su slick soffrirà — la gomma da pioggia vale oro.","Ceux en slicks vont souffrir — le pneu pluie vaut de l'or."],
+"Pista molhada: cuidado nas primeiras curvas, sem loucuras.":["Wet track: careful in the first corners, no madness.","Pista mojada: cuidado en las primeras curvas, sin locuras.","Pista bagnata: attenzione alle prime curve, niente follie.","Piste mouillée : prudence aux premiers virages, pas de folies."],
+"Só contra bots: acelera a corrida (ela continua sem pausa)":["Bots only: speed up the race (it continues without pause)","Solo contra bots: acelera la carrera (sigue sin pausa)","Solo contro i bot: accelera la gara (continua senza pausa)","Bots uniquement : accélérer la course (elle continue sans pause)"],
+"Algo na pista — o pelotão reagrupa. Parada agora sai barata.":["Something on track — the field regroups. Stopping now is cheap.","Algo en pista — el pelotón se reagrupa. Parar ahora sale barato.","Qualcosa in pista — il gruppo si ricompatta. Fermarsi ora costa poco.","Quelque chose en piste — le peloton se regroupe. S'arrêter maintenant coûte peu."],
+"estratégia ao vivo, sem pausa — decide com a corrida andando":["live strategy, no pause — decide with the race running","estrategia en vivo, sin pausa — decide con la carrera en marcha","strategia dal vivo, senza pausa — decidi con la gara in corso","stratégie en direct, sans pause — décidez course en cours"],
+"🏆 Fui campeão da temporada no Draft F1 (100pracada F1) com a":["🏆 I won the season championship in Draft F1 (100pracada F1) with","🏆 Fui campeón de la temporada en Draft F1 (100pracada F1) con","🏆 Ho vinto il campionato stagionale in Draft F1 (100pracada F1) con","🏆 J'ai gagné le championnat de la saison dans Draft F1 (100pracada F1) avec"],
+"a cada draft. Quem está com os slots cheios pega o item e tem":["at each draft. Whoever has full slots takes the item and has","en cada draft. Quien tiene los espacios llenos toma el objeto y tiene","a ogni draft. Chi ha gli slot pieni prende l'oggetto e ha","à chaque draft. Qui a les emplacements pleins prend l'objet et a"],
+"Meu orçamento tá contado, vou pescar barganha no fim do leilão":["My budget is tight, I'll fish for bargains at the end of the auction","Mi presupuesto está justo, pescaré gangas al final de la subasta","Il mio budget è contato, pescherò affari a fine asta","Mon budget est serré, je pêcherai les bonnes affaires en fin d'enchères"],
+"Todo mundo pegou o seu item — voltando pro lobby da temporada…":["Everyone took their item — back to the season lobby…","Todos tomaron su objeto — volviendo al lobby de la temporada…","Tutti hanno preso il loro oggetto — ritorno alla lobby della stagione…","Tout le monde a pris son objet — retour au lobby de la saison…"],
+"Você é o último da fila — sobrou o item que restou e ele é seu.":["You're last in line — the leftover item is yours.","Eres el último de la fila — el objeto que sobró es tuyo.","Sei l'ultimo della fila — l'oggetto rimasto è tuo.","Vous êtes dernier de la file — l'objet restant est à vous."],
+"e o meio escala entre os dois conforme a posição. Cada ponto vira":["and the middle scales between the two by position. Each point becomes","y el medio escala entre los dos según la posición. Cada punto se vuelve","e il mezzo scala tra i due secondo la posizione. Ogni punto diventa","et le milieu s'échelonne entre les deux selon la position. Chaque point devient"],
+"Boa sorte pra todo mundo — menos pra mim, que vou levar o Fangio 😄":["Good luck everyone — except me, I'm taking Fangio 😄","Buena suerte a todos — menos a mí, que me llevo a Fangio 😄","Buona fortuna a tutti — tranne me, che prendo Fangio 😄","Bonne chance à tous — sauf moi, je prends Fangio 😄"],
+"Quem não confirmar em 90 segundos recebe a distribuição automática.":["Whoever doesn't confirm in 90 seconds gets the automatic distribution.","Quien no confirme en 90 segundos recibe la distribución automática.","Chi non conferma in 90 secondi riceve la distribuzione automatica.","Qui ne confirme pas en 90 secondes reçoit la distribution automatique."],
+"🌧 Largada com pista molhada — a chuva deve parar por volta da volta":["🌧 Wet-track start — rain should stop around lap","🌧 Salida con pista mojada — la lluvia debería parar alrededor de la vuelta","🌧 Partenza con pista bagnata — la pioggia dovrebbe smettere intorno al giro","🌧 Départ sur piste mouillée — la pluie devrait cesser vers le tour"],
+"☀️ A chuva parou e a pista está secando. Hora de voltar pros slicks.":["☀️ Rain stopped and the track is drying. Time to go back to slicks.","☀️ La lluvia paró y la pista se seca. Hora de volver a los slicks.","☀️ La pioggia è finita e la pista si asciuga. Ora di tornare alle slick.","☀️ La pluie s'est arrêtée, la piste sèche. Il est temps de revenir aux slicks."],
+"todas as equipes completadas com pilotos aleatórios. Direto pro mercado!":["all teams completed with random drivers. Straight to the market!","todos los equipos completados con pilotos aleatorios. ¡Directo al mercado!","tutte le squadre completate con piloti casuali. Dritto al mercato!","toutes les écuries complétées avec des pilotes aléatoires. Directement au marché !"],
+"ia parar de vez, mas volta em último com pneu novo e condição recuperada!":["was going to stop for good, but returns last on new tyres with recovered condition!","iba a parar del todo, pero vuelve último con neumático nuevo y condición recuperada!","stava per fermarsi del tutto, ma torna ultimo con gomma nuova e condizione recuperata!","allait s'arrêter pour de bon, mais revient dernier en pneus neufs, état récupéré !"],
+"Passivos automáticos — valem pros pilotos a corrida toda, sem ativar nada.":["Automatic passives — they apply to drivers all race, nothing to activate.","Pasivos automáticos — valen para los pilotos toda la carrera, sin activar nada.","Passivi automatici — valgono per i piloti tutta la gara, senza attivare nulla.","Passifs automatiques — ils valent pour les pilotes toute la course, rien à activer."],
+"Pausa pra equilibrar a reta final: quem está atrás no campeonato ganha mais":["Pause to balance the run-in: whoever trails in the championship gains more","Pausa para equilibrar el tramo final: quien va atrás en el campeonato gana más","Pausa per equilibrare il finale: chi è indietro in campionato guadagna di più","Pause pour équilibrer la fin de saison : qui est derrière au championnat gagne plus"],
+"vaga(s) aberta(s) e completou com nome(s) mediano(s) aleatório(s), sem custo:":["open slot(s) completed with random mid-tier name(s), free:","lugar(es) abierto(s) y completó con nombre(s) mediano(s) aleatorio(s), gratis:","posto/i aperto/i completato/i con nome/i medio/i casuale/i, gratis:","place(s) ouverte(s) complétée(s) avec nom(s) médian(s) aléatoire(s), gratuit :"],
+". Monta tua escuderia no leilão e tenta me passar: https://100pracadaf1.com.br":[". Build your team at auction and try to beat me: https://100pracadaf1.com.br",". Arma tu equipo en la subasta e intenta pasarme: https://100pracadaf1.com.br",". Costruisci la tua squadra all'asta e prova a superarmi: https://100pracadaf1.com.br",". Montez votre écurie aux enchères et essayez de me battre : https://100pracadaf1.com.br"],
+"Só contra bots: pula as rodadas restantes do mercado e vai direto pros upgrades":["Bots only: skip remaining market rounds and go straight to upgrades","Solo contra bots: salta las rondas restantes del mercado y ve directo a las mejoras","Solo contro i bot: salta i turni restanti del mercato e vai dritto ai potenziamenti","Bots uniquement : passer les tours restants du marché et aller directement aux améliorations"],
+"A vaga será preenchida automaticamente com um nome mediano aleatório, sem custo.":["The slot will be filled automatically with a random mid-tier name, free.","El lugar se llenará automáticamente con un nombre mediano aleatorio, gratis.","Il posto sarà riempito automaticamente con un nome medio casuale, gratis.","La place sera remplie automatiquement avec un nom médian aléatoire, gratuit."],
+"Só contra bots: distribui seus upgrades automaticamente e vai direto pras corridas":["Bots only: distribute your upgrades automatically and go straight to the races","Solo contra bots: distribuye tus mejoras automáticamente y ve directo a las carreras","Solo contro i bot: distribuisci i potenziamenti automaticamente e vai dritto alle gare","Bots uniquement : distribuer vos améliorations automatiquement et aller directement aux courses"],
+"pra decidir tocando num item seu. Se o tempo acabar, sai o que menos faz falta e o":["to decide by tapping one of your items. If time runs out, the least needed goes out and the","para decidir tocando un objeto tuyo. Si se acaba el tiempo, sale el que menos falta hace y el","per decidere toccando un tuo oggetto. Se il tempo finisce, esce quello che serve meno e il","pour décider en touchant un de vos objets. Si le temps s'écoule, le moins utile sort et le"],
+"num componente do carro (motor, aero, confiabilidade, pneus ou ERS), até o teto de 10.":["on a car component (engine, aero, reliability, tyres or ERS), up to the cap of 10.","en un componente del coche (motor, aero, fiabilidad, neumáticos o ERS), hasta el tope de 10.","su un componente della macchina (motore, aero, affidabilità, gomme o ERS), fino al tetto di 10.","sur un composant de la voiture (moteur, aéro, fiabilité, pneus ou ERS), jusqu'au plafond de 10."],
+"Troca o pneu no painel de estratégia — intermediário ou chuva — ou fica na pista e arrisca.":["Change tyres in the strategy panel — intermediate or wet — or stay out and risk it.","Cambia el neumático en el panel de estrategia — intermedio o lluvia — o quédate en pista y arriesga.","Cambia gomma nel pannello strategia — intermedia o pioggia — o resta in pista e rischia.","Changez de pneus dans le panneau stratégie — intermédiaire ou pluie — ou restez en piste et risquez."],
+"ou postar nos stories: imagem do pódio com a legenda já escrita, chamando a galera pra jogar.":["or post to stories: podium image with caption ready, inviting everyone to play.","o publicar en historias: imagen del podio con la leyenda lista, llamando a todos a jugar.","o pubblicare nelle storie: immagine del podio con didascalia pronta, invitando tutti a giocare.","ou poster en stories : image du podium avec légende prête, invitant tout le monde à jouer."],
+"aproveita o safety car: completa a volta e entra nos boxes no fim dela — tentativa de undercut!":["uses the safety car: completes the lap and pits at the end — undercut attempt!","aprovecha el safety car: completa la vuelta y entra a boxes al final — ¡intento de undercut!","sfrutta la safety car: completa il giro ed entra ai box alla fine — tentativo di undercut!","profite de la safety car : termine le tour et entre aux stands à la fin — tentative d'undercut !"],
+"Vaga aberta é preenchida com um nome mediano aleatorio, sem custo, e abre o mercado de substituições.":["An open slot is filled with a random mid-tier name, free, and the transfer market opens.","Un lugar abierto se llena con un nombre mediano aleatorio, gratis, y abre el mercado de sustituciones.","Un posto aperto viene riempito con un nome medio casuale, gratis, e si apre il mercato di sostituzioni.","Une place ouverte est remplie avec un nom médian aléatoire, gratuit, et le marché des transferts s'ouvre."],
+"pontos! Montei a escuderia no leilão com R$ 100 e levei o título. Bora jogar? https://100pracadaf1.com.br":["points! I built my team at auction with R$ 100 and took the title. Let's play? https://100pracadaf1.com.br","¡puntos! Armé el equipo en la subasta con R$ 100 y me llevé el título. ¿Jugamos? https://100pracadaf1.com.br","punti! Ho costruito la squadra all'asta con R$ 100 e ho vinto il titolo. Giochiamo? https://100pracadaf1.com.br","points ! J'ai monté mon écurie aux enchères avec R$ 100 et remporté le titre. On joue ? https://100pracadaf1.com.br"],
+"Tá colado nele — monta a manobra na reta e vai. Ritmo forte ajuda a passar, mas o ar sujo desgasta teu pneu. P":["Right behind him — set up the move on the straight and go. Strong pace helps pass, but dirty air wears your tyre. P","Pegado a él — arma la maniobra en la recta y ve. Ritmo fuerte ayuda a pasar, pero el aire sucio desgasta tu neumático. P","Incollato a lui — prepara la manovra sul rettilineo e vai. Ritmo forte aiuta a passare, ma l'aria sporca consuma la gomma. P","Collé à lui — préparez la manœuvre dans la ligne droite et allez-y. Rythme fort aide à passer, mais l'air sale use votre pneu. P"],
+"Decide agora, pra cada piloto: trocar de pneu ou manter (entre os jogos que ainda restam) e o ritmo da relargada.":["Decide now, for each driver: change tyres or keep (from remaining sets) and restart pace.","Decide ahora, para cada piloto: cambiar neumático o mantener (entre los juegos restantes) y el ritmo de relanzada.","Decidi ora, per ogni pilota: cambiare gomma o mantenere (tra i treni rimasti) e ritmo di ripartenza.","Décidez maintenant, pour chaque pilote : changer de pneus ou garder (parmi les trains restants) et rythme de redépart."],
+"itens sorteados, um pra cada equipe — quem tem menos pontos escolhe primeiro, o líder fica com o último que sobrar.":["drawn items, one per team — fewest points picks first, the leader gets the last leftover.","objetos sorteados, uno por equipo — quien tiene menos puntos elige primero, el líder se queda con el último.","oggetti sorteggiati, uno per squadra — chi ha meno punti sceglie primo, il leader prende l'ultimo rimasto.","objets tirés, un par écurie — le moins de points choisit d'abord, le leader récupère le dernier restant."],
+"A parada automática chama o carro quando pneu, cansaço ou condição apertam — ou quando o tempo vira. Ritmo agressivo anda mais e cobra depois.":["The automatic stop calls the car when tyre, fatigue or condition bite — or when weather turns. Aggressive pace goes faster and charges later.","La parada automática llama el coche cuando neumático, cansancio o condición aprietan — o cuando cambia el tiempo. Ritmo agresivo anda más y cobra después.","La sosta automatica chiama la macchina quando gomma, stanchezza o condizione stringono — o quando il tempo cambia. Ritmo aggressivo va più forte e presenta il conto dopo.","L'arrêt automatique appelle la voiture quand pneu, fatigue ou état serrent — ou quand le temps tourne. Rythme agressif va plus vite et fait payer après."],
+"Toque em um item pra escolher. No draft só sobram nomes medianos — estrela só no martelo. Não escolher a tempo: entra um nome mediano aleatorio, sem custo.":["Tap an item to pick. Only mid-tier names remain in the draft — stars only under the hammer. No pick in time: a random mid-tier name comes in, free.","Toca un objeto para elegir. En el draft solo quedan nombres medianos — estrellas solo en el martillo. Sin elegir a tiempo: entra un nombre mediano aleatorio, gratis.","Tocca un oggetto per scegliere. Nel draft restano solo nomi medi — le stelle solo col martello. Senza scegliere in tempo: entra un nome medio casuale, gratis.","Touchez un objet pour choisir. Il ne reste que des noms médians au draft — les stars seulement sous le marteau. Sans choix à temps : un nom médian aléatoire entre, gratuit."],
+"Pneu de seco na chuva perde muito tempo. Decide por piloto: parar e trocar pra qual composto, ou ficar e arriscar. A corrida NÃO pausa — sem resposta, a equipe chama pro box pra intermediários.":["Dry tyres in rain lose a lot of time. Decide per driver: stop for which compound, or stay and risk it. The race does NOT pause — no answer, the team calls him in for intermediates.","Neumático de seco en lluvia pierde mucho tiempo. Decide por piloto: parar por qué compuesto, o quedarse y arriesgar. La carrera NO pausa — sin respuesta, el equipo lo llama por intermedios.","Gomma da asciutto nella pioggia perde molto tempo. Decidi per pilota: fermarsi per quale mescola, o restare e rischiare. La gara NON si ferma — senza risposta, la squadra lo chiama per le intermedie.","Pneu sec sous la pluie perd beaucoup de temps. Décidez par pilote : s'arrêter pour quel composé, ou rester et risquer. La course ne s'arrête PAS — sans réponse, l'équipe l'appelle pour des intermédiaires."],
+"Decide por piloto: adiantar a parada agora (perde bem menos tempo que em bandeira verde e pode render o undercut) ou ficar na pista. Quem parar completa a volta":["Decide per driver: bring the stop forward now (loses far less time than under green and may yield the undercut) or stay out. Whoever stops completes the lap","Decide por piloto: adelantar la parada ahora (pierde mucho menos tiempo que en bandera verde y puede dar el undercut) o quedarse en pista. Quien pare completa la vuelta","Decidi per pilota: anticipare la sosta ora (perde molto meno tempo che in bandiera verde e può dare l'undercut) o restare in pista. Chi si ferma completa il giro","Décidez par pilote : avancer l'arrêt maintenant (perd bien moins de temps que sous drapeau vert et peut donner l'undercut) ou rester en piste. Qui s'arrête termine le tour"],
+"está":["is","está","è","est"],
+"que a":["that the","que la","che la","que la"],
+/* correções auditoria */
+"Q1, Q2 e Q3":["Q1, Q2 and Q3","Q1, Q2 y Q3","Q1, Q2 e Q3","Q1, Q2 et Q3"],
+"12 minutos ★ recomendado":["12 minutes ★ recommended","12 minutos ★ recomendado","12 minuti ★ consigliato","12 minutes ★ recommandé"],
+"Pintura do item":["Painting of the item","Pintura del objeto","Dipinto dell'oggetto","Peinture de l'objet"],
+"recomendado":["recommended","recomendado","consigliato","recommandé"],
+"lotes por jogador":["lots per player","lotes por jugador","lotti a giocatore","lots par joueur"],
+"minutos":["minutes","minutos","minuti","minutes"],
+"segundos":["seconds","segundos","secondi","secondes"],
+"horas de corrida":["hours of racing","horas de carrera","ore di gara","heures de course"],
+"Lendário":["Legendary","Legendario","Leggendario","Légendaire"],
+"★ Lendário":["★ Legendary","★ Legendario","★ Leggendario","★ Légendaire"],
+"Piloto especial, só aqui:":["Special driver, only here:","Piloto especial, solo aquí:","Pilota speciale, solo qui:","Pilote spécial, seulement ici :"],
+"passivo · vale pros dois pilotos, temporada toda":["passive · applies to both drivers, all season","pasivo · vale para los dos pilotos, toda la temporada","passivo · vale per entrambi i piloti, tutta la stagione","passif · vaut pour les deux pilotes, toute la saison"],
+"passivo · no máximo 1 por equipe":["passive · max 1 per team","pasivo · máximo 1 por equipo","passivo · massimo 1 a squadra","passif · max 1 par écurie"],
+"Entrar / Criar conta":["Log in / Sign up","Acceder / Registrarse","Accedi / Registrati","Connexion / Inscription"],
+"Pintura do upgrade":["Painting of the upgrade","Pintura de la mejora","Dipinto del potenziamento","Peinture de l'amélioration"],
+"Pintura da pista de":["Painting of the track","Pintura de la pista de","Dipinto della pista di","Peinture du circuit de"],
+"Pintura do circuito de":["Painting of the circuit","Pintura del circuito de","Dipinto del circuito di","Peinture du circuit de"],
+"Clica pra ver o traçado do circuito.":["Click to see the circuit layout.","Haz clic para ver el trazado del circuito.","Clicca per vedere il tracciato del circuito.","Cliquez pour voir le tracé du circuit."],
+/* correções probe: navbar mobile + cores/escudos */
+"Sair da partida":["Leave","Salir","Esci","Quitter"],
+"Voltar à partida":["Back to game","Volver","Torna in gara","Retour"],
+"clica pra ficar com ela, o bot troca de cor":["click to take it, the bot switches colour","haz clic para quedártelo, el bot cambia de color","clicca per prenderlo, il bot cambia colore","cliquez pour le prendre, le bot change de couleur"],
+"clica pra ficar com ela, o bot troca":["click to take it, the bot switches","haz clic para quedártelo, el bot cambia","clicca per prenderlo, il bot cambia","cliquez pour le prendre, le bot change"],
+"clica pra ficar com ele, o bot troca":["click to take it, the bot switches","haz clic para quedártelo, el bot cambia","clicca per prenderlo, il bot cambia","cliquez pour le prendre, le bot change"],
+"está com o bot":["is with bot","está con el bot","è con il bot","est chez le bot"],
+"Cor":["Colour","Color","Colore","Couleur"],
+"Escudo":["Shield","Escudo","Scudo","Blason"],
+" deu":[" bid"," pujó"," ha offerto"," a enchéri"],
+"auge em":["peak in","auge en","apice nel","sommet en"],
+"deu":["bid","pujó","ha offerto","a enchéri"],
+"lance de":["bid of","puja de","offerta di","enchère de"],
+"cobriu":["covered","cubrió","ha coperto","a couvert"],
+"passou o lote":["passed the lot","pasó el lote","ha passato il lotto","a passé le lot"],
+"Entrar / Criar conta":["Log in","Acceder","Accedi","Connexion"],
+/* correções home: bloco de conta */
+"Jogando como":["Playing as","Jugando como","In gioco come","Vous jouez en tant que"],
+"Lote encerrado":["Lot closed", "Lote cerrado", "Lotto chiuso", "Lot terminé"],
+"Mudar ritmo de":["Change pace for", "Cambiar ritmo de", "Cambia ritmo di", "Changer le rythme de"],
+"Máximo de 3 paradas planejadas":["Maximum of 3 planned stops", "Máximo de 3 paradas planeadas", "Massimo 3 soste pianificate", "Maximum 3 arrêts prévus"],
+"Ritmo de":["Pace for", "Ritmo de", "Ritmo di", "Rythme de"],
+"Sem jogo desse composto nesta corrida":["No sets of this compound in this race", "Sin juego de este compuesto en esta carrera", "Nessun treno di questa mescola in questa gara", "Aucun train de ce composé dans cette course"],
+"Volta planejada da parada de":["Planned stop lap for", "Vuelta planeada de la parada de", "Giro pianificato della sosta di", "Tour prévu de l'arrêt de"],
+"foi para":["went to", "fue para", "è andato a", "est allé à"],
+"na":["on", "en", "al", "au"],
+"para":["to", "para", "a", "pour"],
+"pro P2":["to P2", "al P2", "dal P2", "du P2"],
+"verde = onde dá pra ultrapassar":["green = where you can overtake", "verde = donde se puede adelantar", "verde = dove si può sorpassare", "vert = là où on peut dépasser"],
+"· fim":["· finished", "· fin", "· fine", "· fin"],
+"médio":["medium", "medio", "media", "médium"],
+"macio":["soft", "blando", "soft", "tendre"],
+"duro":["hard", "duro", "dura", "dur"],
+"intermediário":["intermediate", "intermedio", "intermedia", "intermédiaire"],
+"chuva":["rain", "lluvia", "pioggia", "pluie"],
+};
+
+/* ===== Motor i18n: PT (original) -> EN/ES/IT/FR, preferência local ===== */
+(function(){
+"use strict";
+var LANGS=[
+ {id:"pt",code:"PT",name:"Português",html:"pt-BR",idx:-1,sel:"Selecionar idioma"},
+ {id:"en",code:"EN",name:"English",html:"en",idx:0,sel:"Select language"},
+ {id:"es",code:"ES",name:"Español",html:"es",idx:1,sel:"Seleccionar idioma"},
+ {id:"it",code:"IT",name:"Italiano",html:"it",idx:2,sel:"Seleziona lingua"},
+ {id:"fr",code:"FR",name:"Français",html:"fr",idx:3,sel:"Choisir la langue"}
+];
+var META={
+ en:"You have R$ 100 to build your team at auction: drivers from every era, the leftovers become the car and the GP season decides the title. Create a room and call your friends, or race the bots.",
+ es:"Tienes R$ 100 para armar tu equipo en la subasta: pilotos de todas las eras, lo que sobra es el coche y la temporada de GPs decide el título. Crea una sala y llama a tu gente, o corre contra bots.",
+ it:"Hai R$ 100 per costruire la tua squadra all'asta: piloti di tutte le ere, il resto diventa la macchina e la stagione di GP decide il titolo. Crea una stanza e chiama gli amici, o corri contro i bot.",
+ fr:"Vous avez R$ 100 pour monter votre écurie aux enchères : des pilotes de toutes les époques, le reste devient la voiture et la saison de GP décide du titre. Créez un salon et appelez vos amis, ou courez contre les bots."
+};
+var cur="pt",curIdx=-1;
+try{
+ var saved=localStorage.getItem("100pracadaf1-lang");
+ if(saved&&LANGS.some(function(l){return l.id===saved;}))cur=saved;
+ else{
+  var nav=(navigator.language||"pt").toLowerCase().slice(0,2);
+  cur=["pt","en","es","it","fr"].indexOf(nav)>=0?nav:"pt";
+ }
+}catch(e){}
+function langObj(){for(var i=0;i<LANGS.length;i++)if(LANGS[i].id===cur)return LANGS[i];return LANGS[0];}
+curIdx=langObj().idx;
+
+/* frases p/ substituição dentro de textos compostos, indexadas pela 1ª palavra */
+var phraseByWord={},upperMap={};
+Object.keys(I18N_DICT).forEach(function(k){
+ if(k.indexOf(" ")>=0||k.length>=4){
+  var w=k.split(/[\s·—–:;,()\[\]]+/).filter(Boolean)[0];
+  if(w){w=w.toLowerCase();(phraseByWord[w]=phraseByWord[w]||[]).push(k);}
+ }
+ var up=k.toUpperCase();
+ if(up!==k&&k.length>=4&&!I18N_DICT[up])upperMap[up]=k;
+});
+Object.keys(phraseByWord).forEach(function(w){
+ phraseByWord[w].sort(function(a,b){return b.length-a.length;});
+});
+var cache={};
+function escRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");}
+function isWordCh(c){return !!c&&/[\p{L}\p{N}]/u.test(c);}
+
+var PATTERNS=[
+ [/^\(~V(\d+)\)$/,["(~L$1)", "(~V$1)", "(~G$1)", "(~T$1)"]],
+ [/^Pneu (.+), desgaste (\d+)%$/,["$T tyre, $2% wear", "Neumático $T, desgaste $2%", "Gomma $T, usura $2%", "Pneu $T, usure $2 %"]],
+ [/^Lote (\d+) de (\d+) · Piloto$/,["Lot $1 of $2 · Driver", "Lote $1 de $2 · Piloto", "Lotto $1 di $2 · Pilota", "Lot $1 sur $2 · Pilote"]],
+ [/^Lote (\d+) de (\d+) · Engenheiro$/,["Lot $1 of $2 · Engineer", "Lote $1 de $2 · Ingeniero", "Lotto $1 di $2 · Ingegnere", "Lot $1 sur $2 · Ingénieur"]],
+ [/^P(\d+) · volta (\d+) · \+([\d,]+)s pro P(\d+) · ([\d,]+)s pro P(\d+) atrás$/,["P$1 · lap $2 · +$3s to P$4 · $5s to P$6 behind", "P$1 · vuelta $2 · +$3s al P$4 · $5s al P$6 detrás", "P$1 · giro $2 · +$3s dal P$4 · $5s dal P$6 dietro", "P$1 · tour $2 · +$3s du P$4 · $5s du P$6 derrière"]],
+ [/^P(\d+) · volta (\d+) · \+([\d,]+)s pro P(\d+)$/,["P$1 · lap $2 · +$3s to P$4", "P$1 · vuelta $2 · +$3s al P$4", "P$1 · giro $2 · +$3s dal P$4", "P$1 · tour $2 · +$3s du P$4"]],
+ [/^P(\d+) · volta (\d+) · ([\d,]+)s pro P(\d+) atrás$/,["P$1 · lap $2 · $3s to P$4 behind", "P$1 · vuelta $2 · $3s al P$4 detrás", "P$1 · giro $2 · $3s dal P$4 dietro", "P$1 · tour $2 · $3s du P$4 derrière"]],
+ [/^P(\d+) · volta (\d+)$/,["P$1 · lap $2", "P$1 · vuelta $2", "P$1 · giro $2", "P$1 · tour $2"]],
+ [/^(\d+) jogo$/,["$1 set", "$1 juego", "$1 treno", "$1 train"]],
+ [/^(\d+) jogos$/,["$1 sets", "$1 juegos", "$1 treni", "$1 trains"]],
+ [/^Parada (\d+) planejada$/,["Stop $1 planned", "Parada $1 planeada", "Sosta $1 pianificata", "Arrêt $1 prévu"]],
+ [/^~V(\d+)$/,["~L$1", "~V$1", "~G$1", "~T$1"]],
+ [/^V(\d+)$/,["L$1", "V$1", "G$1", "T$1"]],
+ [/^BOX(\d*) ~V(\d+)$/,["BOX$1 ~L$2", "BOX$1 ~V$2", "BOX$1 ~G$2", "BOX$1 ~T$2"]],
+ [/^BOX(\d*) V(\d+)$/,["BOX$1 L$2", "BOX$1 V$2", "BOX$1 G$2", "BOX$1 T$2"]],
+ [/^70% ~V(\d+)$/,["70% ~L$1", "70% ~V$1", "70% ~G$1", "70% ~T$1"]],
+ [/^Referência 70% · ~V(\d+)$/,["70% reference · ~L$1", "Referencia 70% · ~V$1", "Riferimento 70% · ~G$1", "Référence 70 % · ~T$1"]],
+ [/^(~?)V(\d+) · (~?)V(\d+) · (~?)V(\d+)$/,["$1L$2 · $3L$4 · $5L$6", "$1V$2 · $3V$4 · $5V$6", "$1G$2 · $3G$4 · $5G$6", "$1T$2 · $3T$4 · $5T$6"]],
+ [/^(~?)V(\d+) · (~?)V(\d+)$/,["$1L$2 · $3L$4", "$1V$2 · $3V$4", "$1G$2 · $3G$4", "$1T$2 · $3T$4"]],
+ [/^chuva ~V(\d+)$/,["rain ~L$1", "lluvia ~V$1", "pioggia ~G$1", "pluie ~T$1"]],
+ [/^seca ~V(\d+)$/,["dry ~L$1", "seco ~V$1", "asciutta ~G$1", "sec ~T$1"]],
+ [/^desgaste · (.+) 1v$/,["wear · $T 1 lap", "desgaste · $T 1 vuelta", "usura · $T 1 giro", "usure · $T 1 tour"]],
+ [/^desgaste · (.+) (\d+)v$/,["wear · $T $2 laps", "desgaste · $T $2 vueltas", "usura · $T $2 giri", "usure · $T $2 tours"]],
+ [/^Sem volta fixa: para sozinho ao bater ~70% \(~V(\d+)\); escolhe outra volta ou antecipa no botão manual\.$/,["No fixed lap: stops on its own at ~70% (~L$1); pick another lap or bring it forward with the manual button.", "Sin vuelta fija: para solo al llegar a ~70% (~V$1); elige otra vuelta o adelántala con el botón manual.", "Senza giro fisso: si ferma da solo al ~70% (~G$1); scegli un altro giro o anticipala col pulsante manuale.", "Sans tour fixe : s'arrête tout seul à ~70 % (~T$1) ; choisissez un autre tour ou avancez-le avec le bouton manuel."]],
+ [/^Para sozinho no fim da V(\d+); botão manual antecipa, \+ adia \(referência 70% ~V(\d+)\)\.$/,["Stops on its own at the end of L$1; the manual button brings it forward, + postpones it (70% reference ~L$2).", "Para solo al final de la V$1; el botón manual la adelanta, + la retrasa (referencia 70% ~V$2).", "Si ferma da solo alla fine del G$1; il pulsante manuale la anticipa, + la rimanda (riferimento 70% ~G$2).", "S'arrête tout seul à la fin du T$1 ; le bouton manuel l'avance, + le retarde (référence 70 % ~T$2)."]],
+ [/^Plano cumprido \((\d+) parada\(s\)\); outra parada só no botão manual\.$/,["Plan done ($1 stop(s)); another stop only with the manual button.", "Plan cumplido ($1 parada(s)); otra parada solo con el botón manual.", "Piano completato ($1 sosta/e); un'altra sosta solo col pulsante manuale.", "Plan terminé ($1 arrêt(s)) ; un autre arrêt seulement avec le bouton manuel."]],
+ [/^⚠ Pneu crítico: (\d+)% — perdendo rendimento$/,["⚠ Critical tyre: $1% — losing performance", "⚠ Neumático crítico: $1% — perdiendo rendimiento", "⚠ Gomma critica: $1% — perde rendimento", "⚠ Pneu critique : $1 % — perte de performance"]],
+ [/^🔧 Volta da parada \(V(\d+)\): entra no box no fim dela — \+ adia, botão antecipa$/,["🔧 Stop lap (L$1): pits at the end of it — + postpones, button brings it forward", "🔧 Vuelta de la parada (V$1): entra a boxes al final de ella — + retrasa, el botón adelanta", "🔧 Giro della sosta (G$1): entra ai box alla fine — + rimanda, il pulsante anticipa", "🔧 Tour de l'arrêt (T$1) : rentre au stand à la fin — + retarde, le bouton avance"]],
+ [/^Parada planejada era a V(\d+) — entra no box no fim desta volta$/,["Planned stop was L$1 — pits at the end of this lap", "La parada planeada era la V$1 — entra a boxes al final de esta vuelta", "La sosta pianificata era il G$1 — entra ai box alla fine di questo giro", "L'arrêt prévu était le T$1 — rentre au stand à la fin de ce tour"]],
+ [/^Parada automática na próxima volta \(V(\d+)\)$/,["Automatic stop next lap (L$1)", "Parada automática en la siguiente vuelta (V$1)", "Sosta automatica al prossimo giro (G$1)", "Arrêt automatique au prochain tour (T$1)"]],
+ [/^Janela de box: pneu em (\d+)% — aos 70% o rendimento desaba$/,["Pit window: tyre at $1% — at 70% performance collapses", "Ventana de boxes: neumático en $1% — al 70% el rendimiento se desploma", "Finestra box: gomma al $1% — al 70% il rendimento crolla", "Fenêtre d'arrêt : pneu à $1 % — à 70 % la performance s'effondre"]],
+ [/^\(~V(\d+) no ritmo atual\): para sozinho ao bater os 70%, ou antecipa no botão manual\.$/,["(~L$1 at the current pace): stops on its own at 70%, or bring it forward with the manual button.", "(~V$1 al ritmo actual): para solo al llegar al 70%, o adelántala con el botón manual.", "(~G$1 al ritmo attuale): si ferma da solo al 70%, o anticipala col pulsante manuale.", "(~T$1 au rythme actuel) : s'arrête tout seul à 70 %, ou avancez-le avec le bouton manuel."]],
+ [/^volta (\d+)$/,["lap $1", "vuelta $1", "giro $1", "tour $1"]],
+ [/^\+ Adicionar parada \((\d+) de 3\)$/,["+ Add stop ($1 of 3)", "+ Añadir parada ($1 de 3)", "+ Aggiungi sosta ($1 di 3)", "+ Ajouter un arrêt ($1 sur 3)"]],
+ [/^Sem jogo desse composto — acabaram os (\d+)$/,["No sets of this compound — all $1 are gone", "Sin juego de este compuesto — se acabaron los $1", "Nessun treno di questa mescola — finiti tutti e $1", "Aucun train de ce composé — les $1 sont épuisés"]],
+ [/^Pneu (.+), sem jogos restantes$/,["$T tyre, no sets left", "Neumático $T, sin juegos restantes", "Gomma $T, senza treni rimasti", "Pneu $T, sans trains restants"]],
+ [/^Pneu (.+), (\d+) jogos restantes$/,["$T tyre, $2 sets left", "Neumático $T, $2 juegos restantes", "Gomma $T, $2 treni rimasti", "Pneu $T, $2 trains restants"]],
+ [/^(\d+) pilotos · caem os (\d+) mais lentos$/,["$1 drivers · the $2 slowest drop out", "$1 pilotos · caen los $2 más lentos", "$1 piloti · cadono i $2 più lenti", "$1 pilotes · les $2 plus lents sont éliminés"]],
+ [/^(\d+) pilotos · cai o mais lento$/,["$1 drivers · the slowest drops out", "$1 pilotos · cae el más lento", "$1 piloti · cade il più lento", "$1 pilotes · le plus lent est éliminé"]],
+ [/^(\d+) pilotos · disputa da pole position$/,["$1 drivers · fight for pole position", "$1 pilotos · disputa de la pole position", "$1 piloti · sfida per la pole position", "$1 pilotes · bataille pour la pole position"]],
+ [/^Lote (\d+) de (\d+)$/,["Lot $1 of $2","Lote $1 de $2","Lotto $1 di $2","Lot $1 sur $2"]],
+ [/^Volta (\d+) de (\d+)$/,["Lap $1 of $2","Vuelta $1 de $2","Giro $1 di $2","Tour $1 sur $2"]],
+ [/^Volta (\d+)$/,["Lap $1","Vuelta $1","Giro $1","Tour $1"]],
+ [/^Corrida (\d+) de (\d+)$/,["Race $1 of $2","Carrera $1 de $2","Gara $1 di $2","Course $1 sur $2"]],
+ [/^Rodada (\d+) de (\d+)$/,["Round $1 of $2","Ronda $1 de $2","Turno $1 di $2","Manche $1 sur $2"]],
+ [/^GP (\d+) de (\d+)$/,["GP $1 of $2","GP $1 de $2","GP $1 di $2","GP $1 sur $2"]],
+ [/^(\d+) corridas na temporada · draft de itens a cada (\d+) corridas$/,["$1 races in the season · item draft every $2 races","$1 carreras en la temporada · draft de objetos cada $2 carreras","$1 gare nella stagione · draft di oggetti ogni $2 gare","$1 courses dans la saison · draft d'objets toutes les $2 courses"]],
+ [/^(\d+) corridas · draft de itens a cada (\d+) corridas$/,["$1 races · item draft every $2 races","$1 carreras · draft de objetos cada $2 carreras","$1 gare · draft di oggetti ogni $2 gare","$1 courses · draft d'objets toutes les $2 courses"]],
+ [/^Você \+ (\d+) bots?$/,["You + $1 bot(s)","Tú + $1 bot(s)","Tu + $1 bot","Vous + $1 bot(s)"]],
+ [/^faltam (\d+) voltas$/,["$1 laps to go","faltan $1 vueltas","mancano $1 giri","plus que $1 tours"]],
+ [/^Faltam (\d+) voltas$/,["$1 laps to go","Faltan $1 vueltas","Mancano $1 giri","Plus que $1 tours"]],
+ [/^(\d+) equipes$/,["$1 teams","$1 equipos","$1 squadre","$1 écuries"]],
+ [/^(\d+) jogadores$/,["$1 players","$1 jugadores","$1 giocatori","$1 joueurs"]],
+ [/^(\d+) pilotos$/,["$1 drivers","$1 pilotos","$1 piloti","$1 pilotes"]],
+ [/^(\d+) corridas$/,["$1 races","$1 carreras","$1 gare","$1 courses"]],
+ [/^(\d+) voltas$/,["$1 laps","$1 vueltas","$1 giri","$1 tours"]],
+ [/^(\d+) itens$/,["$1 items","$1 objetos","$1 oggetti","$1 objets"]],
+ [/^(\d+) pontos$/,["$1 points","$1 puntos","$1 punti","$1 points"]],
+ [/^(\d+) vitórias$/,["$1 wins","$1 victorias","$1 vittorie","$1 victoires"]],
+ [/^(\d+) minutos$/,["$1 minutes","$1 minutos","$1 minuti","$1 minutes"]],
+ [/^(\d+) segundos$/,["$1 seconds","$1 segundos","$1 secondi","$1 secondes"]],
+ [/^(\d+) paradas$/,["$1 stops","$1 paradas","$1 soste","$1 arrêts"]],
+ [/^(\d+) lotes$/,["$1 lots","$1 lotes","$1 lotti","$1 lots"]],
+ [/^Nível (\d+)$/,["Level $1","Nivel $1","Livello $1","Niveau $1"]],
+ [/^Força da zona: (\d+)%$/,["Zone strength: $1%","Fuerza de la zona: $1%","Forza della zona: $1%","Force de la zone : $1 %"]],
+ [/^Impacto típico (\d+) de 5$/,["Typical impact $1 of 5","Impacto típico $1 de 5","Impatto tipico $1 su 5","Impact typique $1 sur 5"]],
+ [/^Entrar na sala do (.+)$/,["Join the room of $1","Entrar a la sala de $1","Entra nella stanza di $1","Rejoindre le salon de $1"]],
+ [/^Sala do (.+)$/,["Room of $1","Sala de $1","Stanza di $1","Salon de $1"]],
+ [/^Convite pra sala do (.+)!$/,["Invite to the room of $1!","¡Invitación a la sala de $1!","Invito alla stanza di $1!","Invitation au salon de $1 !"]],
+ [/^Escudo (.+)$/,["Shield $T","Escudo $T","Scudo $T","Blason $T"]],
+ [/^Cor (.+)$/,["$T colour","Color $T","Colore $T","Couleur $T"]],
+ [/^(\d+)º lugar$/,["$1th place","$1º lugar","$1º posto","$1e place"]],
+ [/^há (\d+) min$/,["$1 min ago","hace $1 min","$1 min fa","il y a $1 min"]],
+ [/^faltam (\d+)s$/,["$1s left","faltan $1s","mancano $1s","plus que $1 s"]],
+ [/^(\d+)s pra escolher$/,["$1s to pick","$1s para elegir","$1s per scegliere","$1 s pour choisir"]],
+ [/^(\d+) lotes por jogador$/,["$1 lots per player","$1 lotes por jugador","$1 lotti a giocatore","$1 lots par joueur"]],
+ [/^(\d+) minutos ★ recomendado$/,["$1 minutes ★ recommended","$1 minutos ★ recomendado","$1 minuti ★ consigliato","$1 minutes ★ recommandé"]],
+ [/^(\d+) minutos$/,["$1 minutes","$1 minutos","$1 minuti","$1 minutes"]],
+ [/^Pintura do item (.+)$/,["Painting of the $T item","Pintura del objeto $T","Dipinto dell'oggetto $T","Peinture de l'objet $T"]],
+ [/^Pintura do upgrade (.+)$/,["Painting of the $T upgrade","Pintura de la mejora $T","Dipinto del potenziamento $T","Peinture de l'amélioration $T"]],
+ [/^Pintura da pista de (.+)$/,["Painting of the $T track","Pintura de la pista de $T","Dipinto della pista di $T","Peinture du circuit de $T"]],
+ [/^Pintura do circuito de (.+)$/,["Painting of the $T circuit","Pintura del circuito de $T","Dipinto del circuito di $T","Peinture du circuit de $T"]],
+ [/^Pintura de (.+)\. Clica pra ver o traçado do circuito\.$/,["Painting of $T. Click to see the circuit layout.","Pintura de $T. Haz clic para ver el trazado del circuito.","Dipinto di $T. Clicca per vedere il tracciato del circuito.","Peinture de $T. Cliquez pour voir le tracé du circuit."]],
+ [/^posição (\d+)$/,["position $1","posición $1","posizione $1","position $1"]],
+ /* mercado de substituições: textos compostos (país, delta, lances, registro) */
+ [/^(.+?) · (.+) · auge em (\d+)$/,["$T · $2 · peak in $3","$T · $2 · auge en $3","$T · $2 · apice nel $3","$T · $2 · sommet en $3"]],
+ [/^(.+?) · ([\d-]+) · (.+) · auge (\d+)$/,["$T · $2 · $3 · peak $4","$T · $2 · $3 · auge $4","$T · $2 · $3 · apice $4","$T · $2 · $3 · sommet $4"]],
+ [/^Bandeira de (.+)$/,["Flag of $T","Bandera de $T","Bandiera di $T","Drapeau de $T"]],
+ [/^Foto de (.+)$/,["Photo of $1","Foto de $1","Foto di $1","Photo de $1"]],
+ [/^Ver os atributos de (.+)$/,["View the attributes of $1","Ver los atributos de $1","Vedi gli attributi di $1","Voir les attributs de $1"]],
+ [/^Pontos fortes: (.+)$/,["Strengths: $T","Puntos fuertes: $T","Punti di forza: $T","Points forts : $T"]],
+ [/^Versão especial do mercado: (.+) \(\+(\d+) de overall\)$/,["Special market version: $T (+$2 overall)","Versión especial del mercado: $T (+$2 de overall)","Versione speciale del mercato: $T (+$2 di overall)","Version spéciale du marché : $T (+$2 d'overall)"]],
+ [/^sobre seu piloto mais fraco \((.+) (\d+)\)$/,["over your weakest driver ($1 $2)","sobre tu piloto más débil ($1 $2)","sul tuo pilota più debole ($1 $2)","sur votre pilote le plus faible ($1 $2)"]],
+ [/^abaixo do seu piloto mais fraco \((.+) (\d+)\)$/,["below your weakest driver ($1 $2)","debajo de tu piloto más débil ($1 $2)","sotto il tuo pilota più debole ($1 $2)","sous votre pilote le plus faible ($1 $2)"]],
+ [/^Mesmo overall do seu piloto mais fraco \((.+) (\d+)\)$/,["Same overall as your weakest driver ($1 $2)","Mismo overall que tu piloto más débil ($1 $2)","Stesso overall del tuo pilota più debole ($1 $2)","Même overall que votre pilote le plus faible ($1 $2)"]],
+ [/^1 passou\/passaram$/,["1 passed","1 pasó","1 ha passato","1 a passé"]],
+ [/^(\d+) passou\/passaram$/,["$1 passed","$1 pasaron","$1 hanno passato","$1 ont passé"]],
+ [/^vencendo (\d+)$/,["winning $1","ganando $1","sta vincendo $1","mène $1"]],
+ [/^passou em tudo$/,["passed on everything","pasó en todo","ha passato tutto","a passé sur tout"]],
+ [/^próxima etapa em$/,["next stage in","siguiente etapa en","prossima fase tra","prochaine étape dans"]],
+ [/^Rodada (\d+) de 3 · trocas$/,["Round $1 of 3 · swaps","Ronda $1 de 3 · cambios","Turno $1 di 3 · scambi","Manche $1 sur 3 · échanges"]],
+ [/^(\d+) de 3$/,["$1 of 3","$1 de 3","$1 di 3","$1 sur 3"]],
+ [/^Vendido pra (.+?) por (R\$ [\d.,]+) · saiu (.+)$/,["Sold to $1 for $2 · $3 left","Vendido a $1 por $2 · salió $3","Venduto a $1 per $2 · è uscito $3","Vendu à $1 pour $2 · $3 est sorti"]],
+ [/^Vendido pra (.+?) por (R\$ [\d.,]+) · escolhendo quem sai…$/,["Sold to $1 for $2 · choosing who leaves","Vendido a $1 por $2 · eligiendo quién sale","Venduto a $1 per $2 · scegliendo chi esce","Vendu à $1 pour $2 · choisit qui sort"]],
+ [/^Você levou (.+?) por (R\$ [\d.,]+) — quem sai\?$/,["You took $1 for $2 — who goes?","Te llevaste $1 por $2 — ¿quién sale?","Hai preso $1 per $2 — chi esce?","Vous avez pris $1 pour $2 — qui sort ?"]],
+ [/^por (R\$ [\d.,]+) — quem sai\?$/,["for $1 — who goes?","por $1 — ¿quién sale?","per $1 — chi esce?","pour $1 — qui sort ?"]],
+ [/^(\d+) overall · custou (R\$ [\d.,]+)$/,["$1 overall · cost $2","$1 overall · costó $2","$1 overall · è costato $2","$1 overall · a coûté $2"]],
+ [/^(\d+) overall · preenchimento automático$/,["$1 overall · automatic fill","$1 overall · relleno automático","$1 overall · riempimento automatico","$1 overall · remplissage automatique"]],
+ [/^— ✦ Mítico \(\+4\) ou ★ Lendário \(\+6 de overall\)\.$/,["— ✦ Mythic (+4) or ★ Legendary (+6 overall).","— ✦ Mítico (+4) o ★ Legendario (+6 de overall).","— ✦ Mitico (+4) o ★ Leggendario (+6 di overall).","— ✦ Mythique (+4) ou ★ Légendaire (+6 d'overall)."]],
+ [/^🛒 Mercado de substituições aberto! 3 rodadas, 3 nomes por vez\. Quem vencer um lance troca alguém da equipe — o gasto sai da sobra dos upgrades\. E fica de olho: de vez em quando um nome vem em versão especial — ✦ Mítico \(\+4\) ou ★ Lendário \(\+6 de overall\)\.$/,["🛒 Transfer market open! 3 rounds, 3 names at a time. Whoever wins a bid swaps someone on the team — the cost comes out of the upgrade leftover. And keep an eye out: now and then a name comes in a special version — ✦ Mythic (+4) or ★ Legendary (+6 overall).","🛒 ¡Mercado de fichajes abierto! 3 rondas, 3 nombres a la vez. Quien gane una puja cambia a alguien del equipo — el gasto sale de lo que sobra de las mejoras. Y ojo: de vez en cuando un nombre viene en versión especial — ✦ Mítico (+4) o ★ Legendario (+6 de overall).","🛒 Mercato dei trasferimenti aperto! 3 turni, 3 nomi alla volta. Chi vince un'offerta scambia qualcuno della squadra — la spesa esce dal resto dei potenziamenti. E occhio: ogni tanto un nome arriva in versione speciale — ✦ Mitico (+4) o ★ Leggendario (+6 di overall).","🛒 Marché des transferts ouvert ! 3 manches, 3 noms à la fois. Qui gagne une enchère échange quelqu'un de l'écurie — le coût sort du reste des améliorations. Et attention : de temps en temps un nom arrive en version spéciale — ✦ Mythique (+4) ou ★ Légendaire (+6 d'overall)."]],
+ [/^: (.+)\. 35 segundos pra dar lance nas três ao mesmo tempo\.$/,[": $1. 35 seconds to bid on all three at the same time.",": $1. 35 segundos para pujar por los tres al mismo tiempo.",": $1. 35 secondi per offrire su tutti e tre allo stesso tempo.",": $1. 35 secondes pour enchérir sur les trois en même temps."]],
+ [/^Rodada (\d+) de 3: (.+)\. 35 segundos pra dar lance nas três ao mesmo tempo\.$/,["Round $1 of 3: $2. 35 seconds to bid on all three at the same time.","Ronda $1 de 3: $2. 35 segundos para pujar por los tres al mismo tiempo.","Turno $1 di 3: $2. 35 secondi per offrire su tutti e tre allo stesso tempo.","Manche $1 sur 3 : $2. 35 secondes pour enchérir sur les trois en même temps."]],
+ [/^✦ (.+?) MÍTICO nesta rodada: \+(\d+) de overall( \(\d+ → \d+\))? — versão especial, vale cada centavo!$/,["✦ $1 MYTHIC in this round: +$2 overall$3 — special version, worth every cent!","✦ $1 MÍTICO en esta ronda: +$2 de overall$3 — versión especial, ¡vale cada centavo!","✦ $1 MITICO in questo turno: +$2 di overall$3 — versione speciale, vale ogni centesimo!","✦ $1 MYTHIQUE dans cette manche : +$2 d'overall$3 — version spéciale, vaut chaque centime !"]],
+ [/^★ (.+?) LENDÁRIO nesta rodada: \+(\d+) de overall( \(\d+ → \d+\))? — versão especial, vale cada centavo!$/,["★ $1 LEGENDARY in this round: +$2 overall$3 — special version, worth every cent!","★ $1 LEGENDARIO en esta ronda: +$2 de overall$3 — versión especial, ¡vale cada centavo!","★ $1 LEGGENDARIO in questo turno: +$2 di overall$3 — versione speciale, vale ogni centesimo!","★ $1 LÉGENDAIRE dans cette manche : +$2 d'overall$3 — version spéciale, vaut chaque centime !"]],
+ [/^deu (R\$ [\d.,]+) por (.+)\.$/,["bid $1 for $2.","pujó $1 por $2.","ha offerto $1 per $2.","a enchéri $1 pour $2."]],
+ [/^(.+?) deu (R\$ [\d.,]+) por (.+)\.$/,["$1 bid $2 for $3.","$1 pujó $2 por $3.","$1 ha offerto $2 per $3.","$1 a enchéri $2 pour $3."]],
+ [/^passou em (.+)\.$/,["passed on $1.","pasó en $1.","ha passato $1.","a passé sur $1."]],
+ [/^(.+?) passou em (.+)\.$/,["$1 passed on $2.","$1 pasó en $2.","$1 ha passato $2.","$1 a passé sur $2."]],
+ [/^Rodada (\d+): ninguém levou ninguém\.$/,["Round $1: nobody took anyone.","Ronda $1: nadie se llevó a nadie.","Turno $1: nessuno ha preso nessuno.","Manche $1 : personne n'a pris personne."]],
+ [/^🔨 (.+) é de$/,["🔨 $1 goes to","🔨 $1 es de","🔨 $1 è di","🔨 $1 revient à"]],
+ [/^🔨 (.+?) é de (.+?) por (R\$ [\d.,]+)\.$/,["🔨 $1 goes to $2 for $3.","🔨 $1 es de $2 por $3.","🔨 $1 è di $2 per $3.","🔨 $1 revient à $2 pour $3."]],
+ [/^por (R\$ [\d.,]+)\.$/,["for $1.","por $1.","per $1.","pour $1."]],
+ [/^por$/,["for","por","per","pour"]],
+ [/^⚠ A compra de (.+?) por (.+?) foi cancelada sem cobrança: não havia quem pudesse sair da equipe\.$/,["⚠ The purchase of $1 by $2 was cancelled with no charge: there was nobody who could leave the team.","⚠ La compra de $1 por $2 fue cancelada sin cobro: no había quién pudiera salir del equipo.","⚠ L'acquisto di $1 da parte di $2 è stato annullato senza addebito: non c'era nessuno che potesse uscire dalla squadra.","⚠ L'achat de $1 par $2 a été annulé sans frais : il n'y avait personne qui puisse quitter l'écurie."]],
+ [/^trocou (.+?) por (.+?) \(\+(\d+) de overall a temporada toda\) \((R\$ [\d.,]+)\) — troca automática do mais fraco pelo tempo esgotado\.$/,["swapped $1 for $2 (+$3 overall all season) ($4) — automatic swap of the weakest as time ran out.","cambió $1 por $2 (+$3 de overall toda la temporada) ($4) — cambio automático del más débil por tiempo agotado.","ha scambiato $1 con $2 (+$3 di overall tutta la stagione) ($4) — scambio automatico del più debole per tempo scaduto.","a échangé $1 contre $2 (+$3 d'overall toute la saison) ($4) — échange automatique du plus faible, temps écoulé."]],
+ [/^trocou (.+?) por (.+?) \(\+(\d+) de overall a temporada toda\) \((R\$ [\d.,]+)\)\.$/,["swapped $1 for $2 (+$3 overall all season) ($4).","cambió $1 por $2 (+$3 de overall toda la temporada) ($4).","ha scambiato $1 con $2 (+$3 di overall tutta la stagione) ($4).","a échangé $1 contre $2 (+$3 d'overall toute la saison) ($4)."]],
+ [/^trocou (.+?) por (.+?) \((R\$ [\d.,]+)\) — troca automática do mais fraco pelo tempo esgotado\.$/,["swapped $1 for $2 ($3) — automatic swap of the weakest as time ran out.","cambió $1 por $2 ($3) — cambio automático del más débil por tiempo agotado.","ha scambiato $1 con $2 ($3) — scambio automatico del più debole per tempo scaduto.","a échangé $1 contre $2 ($3) — échange automatique du plus faible, temps écoulé."]],
+ [/^trocou (.+?) por (.+?) \((R\$ [\d.,]+)\)\.$/,["swapped $1 for $2 ($3).","cambió $1 por $2 ($3).","ha scambiato $1 con $2 ($3).","a échangé $1 contre $2 ($3)."]],
+ [/^🔁 (.+?) trocou (.+?) por (.+?) \(\+(\d+) de overall a temporada toda\) \((R\$ [\d.,]+)\) — troca automática do mais fraco pelo tempo esgotado\.$/,["🔁 $1 swapped $2 for $3 (+$4 overall all season) ($5) — automatic swap of the weakest as time ran out.","🔁 $1 cambió $2 por $3 (+$4 de overall toda la temporada) ($5) — cambio automático del más débil por tiempo agotado.","🔁 $1 ha scambiato $2 con $3 (+$4 di overall tutta la stagione) ($5) — scambio automatico del più debole per tempo scaduto.","🔁 $1 a échangé $2 contre $3 (+$4 d'overall toute la saison) ($5) — échange automatique du plus faible, temps écoulé."]],
+ [/^🔁 (.+?) trocou (.+?) por (.+?) \(\+(\d+) de overall a temporada toda\) \((R\$ [\d.,]+)\)\.$/,["🔁 $1 swapped $2 for $3 (+$4 overall all season) ($5).","🔁 $1 cambió $2 por $3 (+$4 de overall toda la temporada) ($5).","🔁 $1 ha scambiato $2 con $3 (+$4 di overall tutta la stagione) ($5).","🔁 $1 a échangé $2 contre $3 (+$4 d'overall toute la saison) ($5)."]],
+ [/^🔁 (.+?) trocou (.+?) por (.+?) \((R\$ [\d.,]+)\) — troca automática do mais fraco pelo tempo esgotado\.$/,["🔁 $1 swapped $2 for $3 ($4) — automatic swap of the weakest as time ran out.","🔁 $1 cambió $2 por $3 ($4) — cambio automático del más débil por tiempo agotado.","🔁 $1 ha scambiato $2 con $3 ($4) — scambio automatico del più debole per tempo scaduto.","🔁 $1 a échangé $2 contre $3 ($4) — échange automatique du plus faible, temps écoulé."]],
+ [/^🔁 (.+?) trocou (.+?) por (.+?) \((R\$ [\d.,]+)\)\.$/,["🔁 $1 swapped $2 for $3 ($4).","🔁 $1 cambió $2 por $3 ($4).","🔁 $1 ha scambiato $2 con $3 ($4).","🔁 $1 a échangé $2 contre $3 ($4)."]]
+];
+function postProcess(s){
+ if(cur==="en"){
+  s=s.replace(/(\d),(\d)/g,"$1.$2");
+  s=s.replace(/(\d+)(?:\.º|º)/g,function(m,n){
+   n=+n;var suf=(n%10===1&&n%100!==11)?"st":(n%10===2&&n%100!==12)?"nd":(n%10===3&&n%100!==13)?"rd":"th";
+   return n+suf;
+  });
+ }else if(cur==="fr"){
+  s=s.replace(/\b1(?:\.º|º)/g,"1er").replace(/(\d+)(?:\.º|º)/g,"$1e");
+ }
+ return s;
+}
+function translateCore(t,exactOnly){
+ if(curIdx<0||!t)return t;
+ var hit=I18N_DICT[t];
+ if(hit)return hit[curIdx];
+ if(upperMap[t]){var h2=I18N_DICT[upperMap[t]];if(h2)return h2[curIdx].toUpperCase();}
+ for(var i=0;i<PATTERNS.length;i++){
+  var pm=t.match(PATTERNS[i][0]);
+  if(pm){var rep=PATTERNS[i][1][curIdx];
+   if(rep.indexOf("$T")>=0)rep=rep.replace("$T",translateCore(pm[1],false));
+   return postProcess(t.replace(PATTERNS[i][0],rep));}
+ }
+ if(exactOnly)return t;
+ /* substituição de frases compostas */
+ var words={},m,re=/[\p{L}\p{N}]+/gu;
+ while((m=re.exec(t))!==null)words[m[0].toLowerCase()]=1;
+ var cand=[];
+ Object.keys(words).forEach(function(w){
+  var arr=phraseByWord[w];if(arr)cand=cand.concat(arr);
+ });
+ if(!cand.length)return postProcess(t);
+ cand.sort(function(a,b){return b.length-a.length;});
+ var out=t;
+ for(var c=0;c<cand.length;c++){
+  var k=cand[c],idx=0,built="",changed=false;
+  while(true){
+   var p=out.indexOf(k,idx);
+   if(p<0){built+=out.slice(idx);break;}
+   var before=p>0?out[p-1]:"",after=out[p+k.length]||"";
+   if(isWordCh(before)||isWordCh(after)){built+=out.slice(idx,p+1);idx=p+1;continue;}
+   built+=out.slice(idx,p)+I18N_DICT[k][curIdx];idx=p+k.length;changed=true;
+  }
+  if(changed)out=built;
+ }
+ return postProcess(out);
+}
+function translateStr(s,exactOnly){
+ if(curIdx<0||typeof s!=="string"||!s.trim())return s;
+ var key=(exactOnly?"!":"")+cur+"|"+s;
+ if(cache[key]!==undefined)return cache[key];
+ var lead=s.match(/^\s*/)[0],trail=s.match(/\s*$/)[0];
+ var core=s.slice(lead.length,s.length-trail.length||undefined);
+ var res=lead+translateCore(core,exactOnly)+trail;
+ if(Object.keys(cache).length>6000)cache={};
+ cache[key]=res;
+ return res;
+}
+
+/* contextos que não traduzem (chat de jogador, código, pix, seletor) */
+var NAME_CTX=".p-name,.p-team,.rc-name,.st-name,.lu-name,.cw-name,.lp-name,.ri-name,.fs-name,.sb-team,.riv-team,.q2-team,#nav-account";
+function contextOf(node){
+ var el=node.nodeType===1?node:node.parentElement;
+ if(!el||!el.closest)return 0;
+ if(el.closest("#i18n-btn,#i18n-menu,.pix-key,[data-no-i18n],script,style,textarea"))return -1;
+ var cf=el.closest("#chat-float-msgs .cf-msg");
+ if(cf&&!cf.classList.contains("sys"))return -1;
+ var lc=el.closest("#lobby-chat");
+ if(lc){
+  var row=el;
+  while(row&&row.parentElement!==lc)row=row.parentElement;
+  if(row&&row.querySelector&&row.querySelector("b"))return -1;
+ }
+ if(el.closest(NAME_CTX))return 1;
+ return 0;
+}
+var origText=new WeakMap(),origAttr=new WeakMap(),lastText=new WeakMap();
+function applyTextNode(node){
+ var ctx=contextOf(node);
+ if(ctx<0)return;
+ var curVal=node.nodeValue;
+ if(!origText.has(node))origText.set(node,curVal);
+ var orig=origText.get(node);
+ if(curVal!==lastText.get(node)&&curVal!==orig){
+  /* jogo escreveu texto novo (em PT): vira a nova origem */
+  orig=curVal;origText.set(node,orig);
+ }
+ var expected=translateStr(orig,ctx===1);
+ if(node.nodeValue!==expected)node.nodeValue=expected;
+ lastText.set(node,expected);
+}
+var ATTRS=["placeholder","title","aria-label","alt"];
+function applyAttrs(el){
+ if(!el.getAttribute||contextOf(el)<0)return;
+ var store=origAttr.get(el);
+ if(!store){store={};origAttr.set(el,store);}
+ ATTRS.forEach(function(a){
+  var v=el.getAttribute(a);
+  if(v==null)return;
+  if(!(a in store))store[a]={orig:v,last:null};
+  var rec=store[a];
+  if(v!==rec.last&&v!==rec.orig)rec.orig=v;
+  var expected=translateStr(rec.orig,false);
+  if(el.getAttribute(a)!==expected)el.setAttribute(a,expected);
+  rec.last=expected;
+ });
+}
+function walk(root){
+ if(!root)return;
+ if(root.nodeType===3){applyTextNode(root);return;}
+ if(root.nodeType!==1&&root.nodeType!==9&&root.nodeType!==11)return;
+ if(root.nodeType===1)applyAttrs(root);
+ var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,null);
+ var n;
+ while((n=tw.nextNode())){
+  if(n.nodeType===3)applyTextNode(n);else applyAttrs(n);
+ }
+}
+var observer=null,pending=false,queuedMuts=[];
+function startObserver(){
+ if(observer)return;
+ observer=new MutationObserver(function(muts){
+  /* nunca descartar lote: o bloco de conta (e outros textos) é reescrito
+     de forma assíncrona em frames movimentados e ficava em português */
+  queuedMuts=queuedMuts.concat(muts);
+  if(pending)return;pending=true;
+  requestAnimationFrame(function(){
+   pending=false;
+   var batch=queuedMuts;queuedMuts=[];
+   observer.disconnect();
+   try{
+    batch.forEach(function(mu){
+     if(mu.type==="characterData")applyTextNode(mu.target);
+     else if(mu.type==="attributes")applyAttrs(mu.target);
+     else mu.addedNodes.forEach(function(nd){walk(nd);});
+    });
+    /* mutações geradas durante o processamento são descartadas */
+    observer.takeRecords();
+   }finally{observe();}
+  });
+ });
+ observe();
+}
+function observe(){
+ if(observer)observer.observe(document.documentElement,{
+  childList:true,subtree:true,characterData:true,
+  attributes:true,attributeFilter:ATTRS
+ });
+}
+function applyAll(){
+ if(observer)observer.disconnect();
+ try{
+  walk(document.body);
+  var titleEl=document.querySelector("title");
+  if(titleEl&&titleEl.firstChild)applyTextNode(titleEl.firstChild);
+  var meta=document.querySelector('meta[name="description"]');
+  if(meta){
+   if(!meta.dataset.i18nPt)meta.dataset.i18nPt=meta.getAttribute("content")||"";
+   meta.setAttribute("content",cur==="pt"?meta.dataset.i18nPt:(META[cur]||meta.dataset.i18nPt));
+  }
+  document.documentElement.lang=langObj().html;
+  if(observer)observer.takeRecords();
+ }finally{observe();}
+}
+
+/* hooks p/ textos fora do DOM: canvas do pódio, legenda/convite, diálogos */
+try{
+ var proto=CanvasRenderingContext2D.prototype;
+ ["fillText","strokeText"].forEach(function(fn){
+  var orig=proto[fn];
+  proto[fn]=function(text){
+   var args=Array.prototype.slice.call(arguments);
+   if(typeof text==="string")args[0]=translateStr(text,false);
+   return orig.apply(this,args);
+  };
+ });
+}catch(e){}
+try{
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  var origWrite=navigator.clipboard.writeText.bind(navigator.clipboard);
+  navigator.clipboard.writeText=function(text){
+   if(typeof text==="string"&&text.indexOf(" ")>=0)text=translateStr(text,false);
+   return origWrite(text);
+  };
+ }
+ if(navigator.share){
+  var origShare=navigator.share.bind(navigator);
+  navigator.share=function(data){
+   if(data&&typeof data==="object"){
+    data=Object.assign({},data);
+    if(typeof data.text==="string")data.text=translateStr(data.text,false);
+    if(typeof data.title==="string")data.title=translateStr(data.title,false);
+   }
+   return origShare(data);
+  };
+ }
+ ["alert","confirm"].forEach(function(fn){
+  var orig=window[fn];
+  if(orig)window[fn]=function(msg){return orig.call(window,typeof msg==="string"?translateStr(msg,false):msg);};
+ });
+}catch(e){}
+
+/* ===== seletor: bolinha no canto da navbar ===== */
+var css=document.createElement("style");
+css.textContent=
+"#i18n-btn{flex:none;width:42px;height:42px;min-height:42px;border-radius:50%;padding:0!important;"+
+"display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:0;line-height:1;cursor:pointer;border:1.5px solid currentColor}"+
+"#i18n-btn svg{width:17px;height:17px;display:block}"+
+"#i18n-btn .i18n-code{font-size:.52rem;font-weight:900;letter-spacing:.08em;margin-top:1px}"+
+"#i18n-menu{position:fixed;z-index:400;min-width:196px;padding:6px;border-radius:14px;"+
+"background:var(--card,#fff);color:var(--ink,#1c1c1c);border:1px solid var(--line,rgba(0,0,0,.15));"+
+"box-shadow:0 14px 38px rgba(0,0,0,.28)}"+
+"#i18n-menu[hidden]{display:none}"+
+".i18n-item{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;border-radius:9px;"+
+"background:transparent;color:inherit;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer;text-align:left}"+
+".i18n-item:hover,.i18n-item:focus-visible{background:var(--marsala-tint,rgba(142,18,32,.1));outline:none}"+
+".i18n-item .i18n-chip{flex:none;min-width:34px;text-align:center;font-size:.68rem;font-weight:900;letter-spacing:.06em;"+
+"padding:3px 0;border-radius:999px;border:1.5px solid currentColor;opacity:.75}"+
+".i18n-item[aria-checked=\"true\"]{font-weight:900}"+
+".i18n-item .i18n-check{margin-left:auto;font-weight:900;visibility:hidden}"+
+".i18n-item[aria-checked=\"true\"] .i18n-check{visibility:visible}"+
+"@media(min-width:701px){.topnav{flex-wrap:nowrap;gap:4px}.topnav>*{flex:none}.topnav button{padding-left:8px;padding-right:8px;letter-spacing:.07em}.topnav #nav-account{flex:0 1 auto;min-width:0}}"+
+"@media(max-width:700px){#i18n-btn{width:38px;height:38px;min-height:38px}#i18n-btn svg{width:15px;height:15px}.topnav{gap:3px;flex-wrap:nowrap}.topnav button{padding-left:6px;padding-right:6px;letter-spacing:.04em}.topnav #nav-account{flex:0 1 auto;min-width:0}.topnav.open{flex-wrap:wrap}}";
+document.head.appendChild(css);
+
+var nav=document.getElementById("topnav");
+var btn=document.createElement("button");
+btn.type="button";btn.id="i18n-btn";
+btn.setAttribute("aria-haspopup","menu");
+btn.setAttribute("aria-expanded","false");
+btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">'+
+ '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9z"/></svg>'+
+ '<span class="i18n-code">PT</span>';
+var menu=document.createElement("div");
+menu.id="i18n-menu";menu.setAttribute("role","menu");menu.hidden=true;
+LANGS.forEach(function(l){
+ var item=document.createElement("button");
+ item.type="button";item.className="i18n-item";
+ item.setAttribute("role","menuitemradio");
+ item.setAttribute("aria-checked","false");
+ item.dataset.lang=l.id;
+ item.innerHTML='<span class="i18n-chip">'+l.code+'</span><span>'+l.name+'</span><span class="i18n-check" aria-hidden="true">✓</span>';
+ item.addEventListener("click",function(){setLang(l.id);closeMenu();btn.focus();});
+ menu.appendChild(item);
+});
+if(nav)nav.appendChild(btn);
+document.body.appendChild(menu);
+
+function paintSelector(){
+ var l=langObj();
+ btn.querySelector(".i18n-code").textContent=l.code;
+ btn.setAttribute("aria-label",l.sel+" ("+l.name+")");
+ btn.title=l.sel;
+ menu.setAttribute("aria-label",l.sel);
+ Array.prototype.forEach.call(menu.children,function(item){
+  item.setAttribute("aria-checked",item.dataset.lang===cur?"true":"false");
+ });
+}
+function openMenu(){
+ menu.hidden=false;
+ btn.setAttribute("aria-expanded","true");
+ var r=btn.getBoundingClientRect();
+ var w=menu.offsetWidth;
+ menu.style.top=(r.bottom+8)+"px";
+ menu.style.left=Math.max(8,Math.min(r.right-w,window.innerWidth-w-8))+"px";
+ var current=menu.querySelector('[aria-checked="true"]')||menu.firstChild;
+ if(current)current.focus();
+}
+function closeMenu(){
+ menu.hidden=true;
+ btn.setAttribute("aria-expanded","false");
+}
+btn.addEventListener("click",function(e){
+ e.stopPropagation();
+ if(menu.hidden)openMenu();else closeMenu();
+});
+document.addEventListener("click",function(e){
+ if(!menu.hidden&&!menu.contains(e.target)&&e.target!==btn)closeMenu();
+});
+document.addEventListener("keydown",function(e){
+ if(menu.hidden)return;
+ var items=Array.prototype.slice.call(menu.children);
+ var i=items.indexOf(document.activeElement);
+ if(e.key==="Escape"){closeMenu();btn.focus();}
+ else if(e.key==="ArrowDown"){e.preventDefault();(items[i+1]||items[0]).focus();}
+ else if(e.key==="ArrowUp"){e.preventDefault();(items[i-1]||items[items.length-1]).focus();}
+});
+window.addEventListener("resize",function(){if(!menu.hidden)closeMenu();});
+
+function setLang(id){
+ cur=id;curIdx=langObj().idx;cache={};
+ try{localStorage.setItem("100pracadaf1-lang",id);}catch(e){}
+ paintSelector();
+ applyAll();
+}
+paintSelector();
+startObserver();
+if(cur!=="pt")applyAll();
+else{
+ document.documentElement.lang="pt-BR";
+ /* registra origens p/ troca posterior sem custo */
+ walk(document.body);
+}
+window.__i18n={setLang:setLang,getLang:function(){return cur;},translate:translateStr};
+})();
+
+</script>
+</body>
+</html>
